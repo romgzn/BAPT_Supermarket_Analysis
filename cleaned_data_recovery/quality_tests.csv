@@ -1,0 +1,12 @@
+test,passed
+Every non-empty transaction retained,True
+Unique source rows,True
+Unique customer keys,True
+Unique product keys,True
+Valid customer IDs represented,True
+Valid product IDs represented,True
+Observed values unchanged,True
+Observed quantities unchanged,True
+Value preserved by joins,True
+Quantity preserved by joins,True
+All sales-ineligible rows flagged,True

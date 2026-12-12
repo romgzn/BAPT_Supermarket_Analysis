@@ -1,0 +1,64 @@
+step,metric,count
+POS_Data (2).csv,Initial rows,386692.0
+POS_Data (2).csv,Trimmed rows,0.0
+POS_Data (2).csv,Empty rows skipped,0.0
+POS_Data (2).csv,Missing Basket_ID,0.0
+POS_Data (2).csv,Missing Date_,0.0
+POS_Data (2).csv,Missing Barcode,0.0
+POS_Data (2).csv,Missing Quantity,0.0
+POS_Data (2).csv,Missing Value_,0.0
+POS_Data (2).csv,Missing LoyaltyCard_ID,0.0
+Loyalty.csv,Initial rows,4384.0
+Loyalty.csv,Trimmed rows,0.0
+Loyalty.csv,Empty rows skipped,2145.0
+Loyalty.csv,Missing Cardholder,0.0
+Loyalty.csv,Missing Status,0.0
+Hierarchy_Categories_Barcodes.csv,Initial rows,9759.0
+Hierarchy_Categories_Barcodes.csv,Trimmed rows,0.0
+Hierarchy_Categories_Barcodes.csv,Empty rows skipped,3493.0
+Hierarchy_Categories_Barcodes.csv,Missing Barcode,0.0
+Hierarchy_Categories_Barcodes.csv,Missing Category A,0.0
+Hierarchy_Categories_Barcodes.csv,Missing Category B,0.0
+Hierarchy_Categories_Barcodes.csv,Missing Category C,12.0
+Repair,Barcode format,0.0
+Repair,LoyaltyCard_ID format,0.0
+Repair,Dates recovered,0.0
+Repair,Customer IDs recovered,0.0
+Numeric values,Missing or invalid Quantity,0.0
+Numeric values,Missing or invalid Value_,0.0
+Repair,Values estimated,0.0
+Repair,Quantities estimated,0.0
+Numeric values,Remaining missing Quantity,0.0
+Numeric values,Remaining missing Value_,0.0
+Financial reconciliation,Original observed value,792650.36
+Financial reconciliation,Final value including estimates,792650.36
+Financial reconciliation,Estimated value added,0.0
+Business rules,possible_duplicate,8.0
+Business rules,zero_value,10654.0
+Business rules,zero_quantity,1.0
+Business rules,sign_mismatch,2.0
+Business rules,basket_mismatch,0.0
+Loyalty,Status standardized,1390.0
+Loyalty,Unknown status,1343.0
+loyalty,Key formats corrected,0.0
+loyalty,Unusable key rows saved separately,2.0
+loyalty,Rows consolidated,0.0
+loyalty,Conflicting fields marked Unknown,0.0
+products,Key formats corrected,0.0
+products,Unusable key rows saved separately,0.0
+products,Rows consolidated,0.0
+products,Conflicting fields marked Unknown,0.0
+Coverage,Transaction rows without customer reference,748.0
+Coverage,Transaction rows without product reference,34.0
+Recovery,Observed customer IDs added,173.0
+Recovery,Observed product IDs added,9.0
+Result,ready_for_sales,386692.0
+Result,ready_for_customer_analysis,386692.0
+Result,ready_for_quantity_analysis,386689.0
+Result,needs_review,11411.0
+Export,pos_original_nonempty,386692.0
+Export,pos_clean,386692.0
+Export,loyalty_clean,2410.0
+Export,products_clean,6275.0
+Export,transactions_enriched,386692.0
+Export,transactions_review,11411.0
