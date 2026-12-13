@@ -1,4 +1,6 @@
-# BAPT_Supermarket_Analysis## Data Cleaning & Data Quality
+# BAPT_Supermarket_Analysis
+
+## Data Cleaning & Data Quality
 
 Στόχος του `cleaning.py` είναι ο καθαρισμός και η ενοποίηση των τριών αρχείων, διατηρώντας όσο το δυνατόν περισσότερη πληροφορία.
 
