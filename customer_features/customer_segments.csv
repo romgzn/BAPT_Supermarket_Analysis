@@ -1,0 +1,2408 @@
+﻿LoyaltyCard_ID,segment,segment_group,Status,frequency,recency,total_spend,cluster
+117311,Drifting away,core,Unknown,5,283,47.68000000000001,4.0
+122293,Occasional: lapsed (no visit in 6+ months),occasional,Elder,2,185,41.53,
+28002183,Loyal regulars,core,Man,80,71,678.61,1.0
+28011966,Alcohol buyers,core,Unknown,5,335,46.4,5.0
+28012303,Occasional: new or light,occasional,Unknown,2,87,46.73,
+28015995,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,325,13.21,
+28016688,"Occasional: one-time, recent",occasional,Elder,1,121,3.84,
+28016715,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,325,5.859999999999999,
+28016796,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,332,16.38,
+28017559,"Occasional: one-time, recent",occasional,Unknown,1,48,6.62,
+28022675,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,255,6.38,
+28023450,Occasional: lapsed (no visit in 6+ months),occasional,Man,2,208,26.28,
+28030043,Fresh-market shoppers,core,Family,10,153,85.34,0.0
+28030067,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,181,44.17,
+28030119,Alcohol buyers,core,Unknown,21,43,222.78,5.0
+28030651,Occasional: new or light,occasional,Unknown,2,138,8.5,
+28030857,"Occasional: one-time, recent",occasional,Unknown,1,46,4.21,
+28030859,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,239,3.4,
+28031107,Fresh-market shoppers,core,Unknown,13,150,333.04,0.0
+28031505,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,252,25.47,
+28031607,Home & personal care,core,Unknown,9,5,263.88,2.0
+28031672,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,220,18.83,
+28031966,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,202,19.630000000000003,
+28033586,Occasional: new or light,occasional,Unknown,3,96,10.85,
+28034685,Drifting away,core,Family,30,239,578.37,4.0
+28036041,Drifting away,core,Unknown,23,177,460.18,4.0
+28036194,Occasional: new or light,occasional,Unknown,4,5,30.130000000000003,
+28036576,Home & personal care,core,Unknown,14,54,154.66,2.0
+28037802,Occasional: new or light,occasional,Unknown,2,162,20.29,
+28098497,Loyal regulars,core,Family,59,10,780.37,1.0
+28103308,"Occasional: one-time, recent",occasional,Unknown,1,58,3.09,
+28106583,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,265,13.6,
+28107493,Loyal regulars,core,Unknown,24,27,481.38,1.0
+28112416,Occasional: new or light,occasional,Family,2,92,41.74,
+28199832,Fresh-market shoppers,core,Unknown,5,54,38.56,0.0
+28200512,Drifting away,core,Unknown,7,288,33.77,4.0
+28208406,Fresh-market shoppers,core,Unknown,7,69,81.22,0.0
+28208703,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,194,24.7,
+28211677,"Occasional: one-time, recent",occasional,Unknown,1,12,20.74,
+28214782,Loyal regulars,core,Family,49,15,859.41,1.0
+28215746,Occasional: new or light,occasional,Unknown,3,142,15.18,
+28219464,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,289,4.48,
+28220782,Drifting away,core,Unknown,38,256,213.96,4.0
+28221545,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,269,40.37,
+28222731,Occasional: lapsed (no visit in 6+ months),occasional,Elder,2,215,24.6,
+28222964,Snack & treat shoppers,core,Family,29,55,334.1,3.0
+28224326,Snack & treat shoppers,core,Unknown,6,229,21.37,3.0
+28229896,Home & personal care,core,Family,11,207,171.21,2.0
+28231236,"Occasional: one-time, recent",occasional,Unknown,1,65,24.63,
+28234853,Loyal regulars,core,Unknown,23,5,325.65000000000003,1.0
+28241024,Drifting away,core,Family,52,145,740.08,4.0
+28246357,Fresh-market shoppers,core,Family,18,156,101.44,0.0
+28247701,Drifting away,core,Unknown,17,248,65.34,4.0
+28248567,Fresh-market shoppers,core,Unknown,10,75,174.51,0.0
+28248594,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,349,5.4,
+28249388,Alcohol buyers,core,Family,19,10,164.8,5.0
+28250830,Drifting away,core,Family,52,134,505.5,4.0
+28251078,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,303,7.45,
+28251947,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,302,8.98,
+28252534,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,246,38.17,
+28253692,Home & personal care,core,Woman,5,191,58.87,2.0
+28299928,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,223,29.2,
+28305507,Alcohol buyers,core,Unknown,7,68,67.24,5.0
+28305562,Occasional: new or light,occasional,Unknown,4,120,21.29,
+28307142,Fresh-market shoppers,core,Family,17,136,162.2,0.0
+28325282,Loyal regulars,core,Man,38,73,158.2,1.0
+28325284,Drifting away,core,Unknown,11,275,193.31,4.0
+28325290,Loyal regulars,core,Unknown,30,23,210.09,1.0
+28325291,Fresh-market shoppers,core,Unknown,5,188,111.39,0.0
+28325300,Drifting away,core,Family,39,281,407.82,4.0
+28325301,Fresh-market shoppers,core,Unknown,6,8,71.89,0.0
+28325302,Loyal regulars,core,Family,56,40,784.64,1.0
+28325303,Drifting away,core,Family,38,291,250.55,4.0
+28325306,Loyal regulars,core,Unknown,18,5,330.13,1.0
+28325307,Occasional: new or light,occasional,Unknown,4,29,21.35,
+28325310,Loyal regulars,core,Elder,41,3,1090.04,1.0
+28325313,Snack & treat shoppers,core,Family,23,3,270.66,3.0
+28325314,Home & personal care,core,Unknown,34,16,539.99,2.0
+28325315,Occasional: new or light,occasional,Family,2,79,20.87,
+28325319,Loyal regulars,core,Family,63,6,553.22,1.0
+28325320,Loyal regulars,core,Elder,24,8,135.29,1.0
+28325322,"Occasional: one-time, recent",occasional,Unknown,1,50,7.010000000000001,
+28325324,Drifting away,core,Woman,12,290,145.68,4.0
+28325325,Occasional: new or light,occasional,Unknown,4,162,24.74,
+28325335,"Occasional: one-time, recent",occasional,Unknown,1,130,27.94,
+28325339,Fresh-market shoppers,core,Unknown,8,47,46.57,0.0
+28325340,Loyal regulars,core,Unknown,19,2,371.2,1.0
+28325341,Drifting away,core,Unknown,21,282,267.67,4.0
+28325349,Loyal regulars,core,Unknown,37,8,495.17,1.0
+28325350,Drifting away,core,Unknown,15,307,323.53,4.0
+28325351,Loyal regulars,core,Unknown,51,39,635.5600000000001,1.0
+28325352,Home & personal care,core,Unknown,14,25,122.72,2.0
+28325355,Loyal regulars,core,Unknown,49,12,474.88,1.0
+28325357,Drifting away,core,Unknown,57,256,1167.96,4.0
+28325362,Snack & treat shoppers,core,Unknown,5,156,38.78,3.0
+28325371,Drifting away,core,Family,30,281,389.4,4.0
+28325377,Loyal regulars,core,Unknown,47,23,285.85,1.0
+28325383,Fresh-market shoppers,core,Family,19,29,261.46,0.0
+28325384,Occasional: new or light,occasional,Unknown,4,68,19.16,
+28325400,Drifting away,core,Unknown,28,229,229.05,4.0
+28325401,Snack & treat shoppers,core,Unknown,13,109,341.54,3.0
+28325402,Home & personal care,core,Elder,15,32,175.21,2.0
+28325414,"Occasional: one-time, recent",occasional,Unknown,1,127,18.32,
+28325421,Loyal regulars,core,Unknown,38,29,272.88,1.0
+28325429,Fresh-market shoppers,core,Unknown,8,270,45.33,0.0
+28325430,Snack & treat shoppers,core,Unknown,8,6,72.75,3.0
+28325431,Snack & treat shoppers,core,Unknown,16,24,61.95,3.0
+28325434,Loyal regulars,core,Elder,58,3,249.35,1.0
+28325437,Home & personal care,core,Unknown,20,39,501.71,2.0
+28325438,Loyal regulars,core,Unknown,58,25,688.13,1.0
+28325445,Fresh-market shoppers,core,Unknown,5,18,82.72999999999999,0.0
+28325446,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,337,16.94,
+28325447,Occasional: new or light,occasional,Unknown,2,124,17.44,
+28325449,Loyal regulars,core,Woman,53,15,1146.68,1.0
+28325451,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,337,24.95,
+28325453,Fresh-market shoppers,core,Unknown,7,31,72.99,0.0
+28325455,Occasional: new or light,occasional,Unknown,2,36,27.86,
+28325461,Loyal regulars,core,Unknown,47,24,481.23,1.0
+28325463,Loyal regulars,core,Family,59,72,865.72,1.0
+28325464,Fresh-market shoppers,core,Unknown,17,54,224.02,0.0
+28325467,Fresh-market shoppers,core,Man,12,38,199.79,0.0
+28325470,Fresh-market shoppers,core,Unknown,11,6,74.87,0.0
+28325471,Fresh-market shoppers,core,Unknown,7,289,38.68,0.0
+28325474,Loyal regulars,core,Family,23,41,477.74,1.0
+28325476,"Occasional: one-time, recent",occasional,Unknown,1,51,7.550000000000001,
+28325483,Fresh-market shoppers,core,Unknown,13,184,105.93,0.0
+28325484,Loyal regulars,core,Family,33,5,914.84,1.0
+28325485,Snack & treat shoppers,core,Unknown,10,116,85.77,3.0
+28325490,Loyal regulars,core,Unknown,24,16,405.29,1.0
+28325491,Drifting away,core,Woman,95,222,1307.41,4.0
+28325493,Fresh-market shoppers,core,Unknown,34,31,453.93,0.0
+28325498,Drifting away,core,Unknown,5,340,115.23,4.0
+28325500,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,281,7.5,
+28325501,Loyal regulars,core,Unknown,34,10,345.16,1.0
+28325502,Drifting away,core,Unknown,7,295,61.3,4.0
+28325530,Fresh-market shoppers,core,Unknown,8,16,139.24,0.0
+28325533,"Occasional: one-time, recent",occasional,Family,1,173,16.99,
+28325537,Fresh-market shoppers,core,Unknown,16,44,328.76,0.0
+28325540,Drifting away,core,Family,14,298,142.75,4.0
+28325543,Loyal regulars,core,Family,114,6,1902.18,1.0
+28325544,Home & personal care,core,Family,27,62,379.2,2.0
+28325547,Drifting away,core,Unknown,13,290,128.24,4.0
+28325550,Loyal regulars,core,Family,42,101,912.06,1.0
+28325559,Alcohol buyers,core,Unknown,11,121,310.48,5.0
+28325563,Alcohol buyers,core,Unknown,7,25,45.55,5.0
+28325568,Snack & treat shoppers,core,Man,7,30,19.71,3.0
+28325572,Fresh-market shoppers,core,Unknown,5,2,26.84,0.0
+28325584,Drifting away,core,Family,17,290,147.48000000000002,4.0
+28325587,Occasional: new or light,occasional,Unknown,4,116,25.83,
+28325588,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,293,7.56,
+28325593,Loyal regulars,core,Woman,63,27,951.06,1.0
+28325597,Home & personal care,core,Unknown,25,32,520.16,2.0
+28325599,Loyal regulars,core,Family,32,107,305.1,1.0
+28325610,"Occasional: one-time, recent",occasional,Unknown,1,128,5.22,
+28325614,Drifting away,core,Family,80,195,611.63,4.0
+28325616,Loyal regulars,core,Family,71,23,823.7,1.0
+28325620,Drifting away,core,Family,116,110,1875.62,4.0
+28325624,Home & personal care,core,Unknown,5,43,184.02,2.0
+28325633,Drifting away,core,Unknown,21,279,256.68,4.0
+28325646,Fresh-market shoppers,core,Family,15,10,78.08,0.0
+28325647,Home & personal care,core,Unknown,18,75,329.77000000000004,2.0
+28325651,Drifting away,core,Family,22,296,223.79,4.0
+28325655,Drifting away,core,Woman,16,286,223.77,4.0
+28325660,Drifting away,core,Family,70,186,480.84,4.0
+28325662,Drifting away,core,Unknown,44,144,300.4,4.0
+28325663,Drifting away,core,Unknown,58,192,782.89,4.0
+28325666,Drifting away,core,Family,66,275,808.77,4.0
+28325682,Loyal regulars,core,Family,72,3,652.75,1.0
+28325685,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,275,26.57,
+28325686,Drifting away,core,Unknown,37,130,515.76,4.0
+28325691,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,190,46.41,
+28325703,Loyal regulars,core,Family,39,13,230.56,1.0
+28325704,Drifting away,core,Family,29,216,943.64,4.0
+28325706,Loyal regulars,core,Family,57,10,689.34,1.0
+28325709,Drifting away,core,Elder,39,184,836.7,4.0
+28325710,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,187,8.11,
+28325713,Fresh-market shoppers,core,Unknown,10,29,41.99,0.0
+28325714,Loyal regulars,core,Family,50,2,283.85,1.0
+28325717,Loyal regulars,core,Unknown,137,4,1415.58,1.0
+28325719,Loyal regulars,core,Unknown,36,4,816.11,1.0
+28325721,Drifting away,core,Unknown,85,268,1340.95,4.0
+28325728,Loyal regulars,core,Unknown,49,8,580.53,1.0
+28325736,Fresh-market shoppers,core,Unknown,6,232,12.41,0.0
+28325738,Fresh-market shoppers,core,Family,9,281,191.82,0.0
+28325739,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,323,14.68,
+28325740,Loyal regulars,core,Unknown,258,2,3025.08,1.0
+28325752,Occasional: new or light,occasional,Family,2,136,34.33,
+28325753,Fresh-market shoppers,core,Unknown,17,90,251.15,0.0
+28325754,Drifting away,core,Unknown,39,209,871.29,4.0
+28325757,Drifting away,core,Unknown,24,149,411.08,4.0
+28325767,Home & personal care,core,Family,37,2,294.98,2.0
+28325771,Drifting away,core,Man,21,262,201.27,4.0
+28325772,Loyal regulars,core,Family,37,54,1213.18,1.0
+28325774,Alcohol buyers,core,Unknown,16,120,180.98,5.0
+28327778,Drifting away,core,Unknown,27,290,191.6,4.0
+28327791,Loyal regulars,core,Family,59,51,726.24,1.0
+28327794,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,324,11.72,
+28327796,Home & personal care,core,Unknown,5,68,113.75,2.0
+28327806,Alcohol buyers,core,Unknown,28,47,337.54,5.0
+28327828,Home & personal care,core,Family,34,52,988.37,2.0
+28327830,Drifting away,core,Man,39,282,555.29,4.0
+28327838,Home & personal care,core,Woman,14,4,216.42,2.0
+28327841,Home & personal care,core,Unknown,5,194,65.46,2.0
+28327848,Drifting away,core,Unknown,28,163,405.98,4.0
+28327854,Loyal regulars,core,Unknown,39,2,583.92,1.0
+28327855,Loyal regulars,core,Family,73,5,864.6800000000001,1.0
+28327861,Drifting away,core,Family,12,299,121.88,4.0
+28327862,Drifting away,core,Unknown,31,233,392.5,4.0
+28327867,Loyal regulars,core,Family,116,2,956.58,1.0
+28327869,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,237,31.37,
+28327870,Home & personal care,core,Man,20,65,98.14,2.0
+28328095,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,274,2.44,
+28328481,Home & personal care,core,Unknown,7,216,48.84,2.0
+28328482,Fresh-market shoppers,core,Unknown,7,128,114.14,0.0
+28328486,Fresh-market shoppers,core,Woman,7,39,91.83,0.0
+28328490,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,310,13.22,
+28328497,Loyal regulars,core,Family,51,11,834.57,1.0
+28328498,"Occasional: one-time, recent",occasional,Unknown,1,27,4.39,
+28328500,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,295,20.28,
+28328501,Loyal regulars,core,Family,76,11,1735.73,1.0
+28328502,Loyal regulars,core,Family,45,11,981.19,1.0
+28328504,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,190,31.18,
+28328511,Loyal regulars,core,Unknown,53,12,1016.0,1.0
+28328514,Fresh-market shoppers,core,Family,8,4,221.75,0.0
+28328517,Loyal regulars,core,Unknown,90,37,1263.77,1.0
+28328518,Home & personal care,core,Unknown,15,109,194.89,2.0
+28328519,Fresh-market shoppers,core,Unknown,5,51,44.97,0.0
+28328522,Drifting away,core,Elder,47,278,546.77,4.0
+28328523,Loyal regulars,core,Family,43,27,358.92,1.0
+28328525,Loyal regulars,core,Family,24,19,267.59,1.0
+28328534,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,232,24.6,
+28328540,Home & personal care,core,Family,44,5,644.53,2.0
+28328543,Drifting away,core,Unknown,6,288,81.81,4.0
+28328544,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,201,48.98,
+28328547,Snack & treat shoppers,core,Family,21,65,101.95,3.0
+28328549,Drifting away,core,Family,30,162,737.5,4.0
+28328558,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,319,22.76,
+28328560,Loyal regulars,core,Family,104,2,1299.58,1.0
+28328561,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,257,14.33,
+28328563,Drifting away,core,Unknown,23,279,224.24,4.0
+28328564,Loyal regulars,core,Family,32,6,693.4399999999999,1.0
+28328565,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,214,38.83,
+28328809,Loyal regulars,core,Family,117,2,2296.34,1.0
+28334548,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,332,14.24,
+28336348,"Occasional: one-time, recent",occasional,Unknown,1,167,3.35,
+28336977,Home & personal care,core,Unknown,7,62,138.06,2.0
+28336989,Snack & treat shoppers,core,Unknown,17,37,129.01999999999998,3.0
+28336990,Snack & treat shoppers,core,Unknown,18,68,207.19,3.0
+28336994,Snack & treat shoppers,core,Unknown,7,162,63.74,3.0
+28336995,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,202,3.47,
+28337000,Fresh-market shoppers,core,Unknown,8,270,95.12,0.0
+28337001,Fresh-market shoppers,core,Unknown,22,43,198.36,0.0
+28337002,Fresh-market shoppers,core,Family,12,32,211.93,0.0
+28337007,Home & personal care,core,Unknown,19,4,239.96,2.0
+28337010,Home & personal care,core,Unknown,6,120,78.0,2.0
+28337025,Drifting away,core,Family,34,282,506.01,4.0
+28337029,Drifting away,core,Unknown,32,290,767.41,4.0
+28337032,Alcohol buyers,core,Unknown,7,41,61.17,5.0
+28337040,Drifting away,core,Unknown,31,284,394.51,4.0
+28337049,"Occasional: one-time, recent",occasional,Family,1,80,55.64,
+28337052,Loyal regulars,core,Woman,58,4,538.19,1.0
+28337054,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,304,27.01,
+28337056,Fresh-market shoppers,core,Family,5,81,56.94,0.0
+28337059,Fresh-market shoppers,core,Unknown,21,143,287.41,0.0
+28337065,Occasional: new or light,occasional,Unknown,4,78,110.09,
+28337066,Loyal regulars,core,Woman,61,3,1504.9,1.0
+28337067,Snack & treat shoppers,core,Elder,8,58,70.24,3.0
+28337068,Fresh-market shoppers,core,Unknown,7,43,121.14,0.0
+28337074,Home & personal care,core,Unknown,68,19,1859.52,2.0
+28337078,Occasional: new or light,occasional,Unknown,2,33,8.45,
+28337085,Snack & treat shoppers,core,Unknown,13,51,79.98,3.0
+28337088,Home & personal care,core,Unknown,56,6,1900.4,2.0
+28337092,Loyal regulars,core,Unknown,47,13,882.61,1.0
+28337094,"Occasional: one-time, recent",occasional,Unknown,1,166,18.41,
+28337096,Occasional: lapsed (no visit in 6+ months),occasional,Elder,3,306,39.91,
+28337097,"Occasional: one-time, recent",occasional,Unknown,1,117,5.69,
+28337099,Occasional: new or light,occasional,Family,4,71,17.93,
+28337100,Occasional: new or light,occasional,Unknown,4,81,34.99,
+28337105,Occasional: new or light,occasional,Elder,3,120,74.44,
+28337106,Loyal regulars,core,Family,53,53,675.66,1.0
+28337107,Loyal regulars,core,Unknown,56,85,387.46,1.0
+28337114,Loyal regulars,core,Unknown,25,13,155.92,1.0
+28337128,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,279,26.68,
+28337131,Loyal regulars,core,Family,93,6,1559.87,1.0
+28337141,Loyal regulars,core,Unknown,45,4,359.9,1.0
+28337142,Loyal regulars,core,Unknown,86,87,1137.54,1.0
+28337143,Fresh-market shoppers,core,Unknown,7,185,152.53,0.0
+28337145,Snack & treat shoppers,core,Family,23,60,162.38,3.0
+28337151,Loyal regulars,core,Unknown,34,26,270.94,1.0
+28337159,Loyal regulars,core,Unknown,52,71,702.15,1.0
+28337160,Home & personal care,core,Unknown,12,134,197.89,2.0
+28337162,Fresh-market shoppers,core,Family,15,108,336.37,0.0
+28337172,Loyal regulars,core,Family,37,4,613.67,1.0
+28338388,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,246,15.48,
+28338569,Alcohol buyers,core,Unknown,6,46,45.21,5.0
+28361090,Home & personal care,core,Family,6,110,69.61,2.0
+28363460,Drifting away,core,Elder,32,275,265.79,4.0
+28366057,Occasional: new or light,occasional,Unknown,2,60,21.06,
+28366455,Occasional: new or light,occasional,Unknown,2,159,34.37,
+28367778,Home & personal care,core,Elder,22,43,484.6,2.0
+28367782,Drifting away,core,Family,17,293,317.06,4.0
+28367786,Occasional: new or light,occasional,Unknown,4,61,53.21,
+28367791,Loyal regulars,core,Man,49,44,985.85,1.0
+28367792,Home & personal care,core,Family,23,22,419.02,2.0
+28367797,Fresh-market shoppers,core,Family,7,115,98.35,0.0
+28367802,Home & personal care,core,Unknown,6,212,21.59,2.0
+28367809,Home & personal care,core,Unknown,5,34,20.18,2.0
+28367811,Loyal regulars,core,Family,31,39,262.03,1.0
+28367818,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,358,13.8,
+28367825,Snack & treat shoppers,core,Unknown,17,50,166.6,3.0
+28367838,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,234,12.8,
+28367839,Fresh-market shoppers,core,Unknown,15,25,191.63,0.0
+28367846,Fresh-market shoppers,core,Family,9,34,61.71,0.0
+28367847,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,283,8.120000000000001,
+28367848,Home & personal care,core,Family,13,4,99.58,2.0
+28367849,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,313,7.220000000000001,
+28367854,Loyal regulars,core,Family,87,30,1022.2,1.0
+28367858,Home & personal care,core,Family,29,1,332.09000000000003,2.0
+28367861,Drifting away,core,Family,18,211,416.93,4.0
+28367866,Fresh-market shoppers,core,Unknown,5,4,39.39,0.0
+28367867,Drifting away,core,Unknown,66,158,1110.05,4.0
+28367869,Home & personal care,core,Family,12,47,234.47,2.0
+28367883,Snack & treat shoppers,core,Woman,8,6,133.62,3.0
+28367886,Home & personal care,core,Unknown,7,6,60.0,2.0
+28367887,Drifting away,core,Unknown,15,248,228.7,4.0
+28367889,Drifting away,core,Unknown,49,206,481.69,4.0
+28367891,Loyal regulars,core,Family,44,118,1091.2,1.0
+28367892,Loyal regulars,core,Couple,60,102,803.18,1.0
+28367895,Occasional: new or light,occasional,Family,4,2,106.01,
+28367897,Loyal regulars,core,Unknown,27,3,351.07,1.0
+28367906,Loyal regulars,core,Family,15,37,411.46,1.0
+28367911,Occasional: new or light,occasional,Unknown,2,30,4.66,
+28367914,Snack & treat shoppers,core,Family,10,124,88.47999999999999,3.0
+28367917,Loyal regulars,core,Unknown,45,4,568.65,1.0
+28367925,Drifting away,core,Family,56,223,440.32,4.0
+28367928,Loyal regulars,core,Family,102,25,1253.09,1.0
+28367931,Drifting away,core,Unknown,40,179,232.9,4.0
+28367932,Drifting away,core,Unknown,9,293,63.44,4.0
+28367945,Snack & treat shoppers,core,Unknown,5,265,45.99,3.0
+28367947,Drifting away,core,Unknown,34,146,938.08,4.0
+28367949,Drifting away,core,Family,33,282,368.44,4.0
+28367950,"Occasional: one-time, recent",occasional,Unknown,1,139,8.6,
+28367951,Loyal regulars,core,Family,58,62,1670.08,1.0
+28367952,Snack & treat shoppers,core,Unknown,10,8,94.7,3.0
+28367958,Drifting away,core,Family,15,275,409.12,4.0
+28367959,Fresh-market shoppers,core,Unknown,12,82,209.93,0.0
+28367967,Snack & treat shoppers,core,Unknown,8,151,43.22,3.0
+28367970,Home & personal care,core,Family,22,107,439.7,2.0
+28367971,Loyal regulars,core,Family,62,30,1038.35,1.0
+28367972,Fresh-market shoppers,core,Unknown,14,12,180.39,0.0
+28367979,Loyal regulars,core,Family,64,1,996.32,1.0
+28367982,Loyal regulars,core,Family,23,30,262.55,1.0
+28367985,Loyal regulars,core,Unknown,56,11,431.38,1.0
+28367987,Snack & treat shoppers,core,Unknown,20,97,261.26,3.0
+28367993,Loyal regulars,core,Man,34,47,299.04,1.0
+28367995,Loyal regulars,core,Woman,43,8,306.5,1.0
+28367997,Home & personal care,core,Unknown,10,80,106.31,2.0
+28367999,Loyal regulars,core,Unknown,30,13,376.83,1.0
+28368006,Loyal regulars,core,Family,61,18,652.79,1.0
+28368008,Drifting away,core,Family,25,100,356.69,4.0
+28368013,Loyal regulars,core,Family,74,51,559.93,1.0
+28368016,Fresh-market shoppers,core,Unknown,13,164,62.39,0.0
+28368024,Occasional: new or light,occasional,Family,2,100,14.77,
+28368031,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,230,20.29,
+28368034,Loyal regulars,core,Unknown,54,10,1577.19,1.0
+28368037,Occasional: new or light,occasional,Family,3,73,24.700000000000003,
+28368045,Occasional: new or light,occasional,Unknown,2,115,59.53,
+28368048,Loyal regulars,core,Family,21,23,346.68,1.0
+28368049,Drifting away,core,Elder,24,292,183.23,4.0
+28368059,Occasional: new or light,occasional,Unknown,3,16,65.27,
+28368061,Loyal regulars,core,Unknown,19,6,110.7,1.0
+28368074,Drifting away,core,Unknown,40,254,444.13,4.0
+28368079,Occasional: new or light,occasional,Unknown,3,176,133.41000000000005,
+28368083,Home & personal care,core,Unknown,6,229,79.9,2.0
+28368093,Loyal regulars,core,Unknown,43,85,1242.59,1.0
+28368096,"Occasional: one-time, recent",occasional,Unknown,1,41,9.85,
+28368097,Home & personal care,core,Unknown,16,50,149.39,2.0
+28368101,Occasional: new or light,occasional,Family,2,121,26.3,
+28368102,Fresh-market shoppers,core,Unknown,6,53,47.84,0.0
+28368106,Occasional: new or light,occasional,Family,4,101,35.63,
+28368108,Loyal regulars,core,Unknown,21,6,476.6,1.0
+28368111,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,275,1.44,
+28368116,Loyal regulars,core,Woman,27,50,451.4,1.0
+28368120,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,352,12.16,
+28368121,Fresh-market shoppers,core,Family,15,135,120.78,0.0
+28368137,Snack & treat shoppers,core,Woman,63,172,661.69,3.0
+28368152,Loyal regulars,core,Unknown,30,71,197.88,1.0
+28368161,Occasional: new or light,occasional,Family,3,37,34.22,
+28368164,Home & personal care,core,Family,11,135,123.57,2.0
+28368169,"Occasional: one-time, recent",occasional,Unknown,1,66,14.12,
+28368179,Snack & treat shoppers,core,Family,18,71,189.55,3.0
+28368185,Occasional: new or light,occasional,Unknown,4,22,38.41,
+28368186,Home & personal care,core,Family,8,87,120.4,2.0
+28368188,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,290,21.93,
+28368189,Loyal regulars,core,Unknown,15,22,152.98,1.0
+28368192,Home & personal care,core,Family,33,64,383.66,2.0
+28368194,Occasional: new or light,occasional,Unknown,2,85,64.25,
+28368195,Loyal regulars,core,Unknown,43,64,478.48,1.0
+28368197,Loyal regulars,core,Family,40,13,388.71,1.0
+28368199,Home & personal care,core,Unknown,12,114,71.14,2.0
+28368202,Drifting away,core,Unknown,12,279,86.9,4.0
+28368206,Loyal regulars,core,Family,40,22,582.12,1.0
+28368207,Snack & treat shoppers,core,Family,17,39,277.37,3.0
+28368211,Drifting away,core,Family,32,262,144.56,4.0
+28368214,Fresh-market shoppers,core,Man,13,69,162.7,0.0
+28368216,Loyal regulars,core,Unknown,61,3,427.06,1.0
+28368219,Fresh-market shoppers,core,Family,9,94,170.48000000000002,0.0
+28368220,Home & personal care,core,Woman,40,13,596.23,2.0
+28368228,Loyal regulars,core,Family,20,18,679.84,1.0
+28368241,Loyal regulars,core,Woman,25,38,632.49,1.0
+28368242,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,187,7.74,
+28368251,Loyal regulars,core,Unknown,30,10,575.65,1.0
+28368260,Snack & treat shoppers,core,Unknown,6,282,33.76,3.0
+28368269,Home & personal care,core,Unknown,5,4,46.4,2.0
+28368271,Drifting away,core,Family,26,297,239.29,4.0
+28368276,Loyal regulars,core,Family,37,85,507.65,1.0
+28368285,Fresh-market shoppers,core,Unknown,5,204,34.63,0.0
+28368293,Snack & treat shoppers,core,Unknown,24,36,520.0600000000001,3.0
+28368297,Fresh-market shoppers,core,Unknown,11,81,113.31,0.0
+28368304,Home & personal care,core,Unknown,12,23,182.85,2.0
+28368305,Home & personal care,core,Family,23,142,756.01,2.0
+28368308,Occasional: lapsed (no visit in 6+ months),occasional,Family,4,256,76.73,
+28368315,Snack & treat shoppers,core,Family,9,89,83.94,3.0
+28368329,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,334,16.96,
+28368330,Occasional: new or light,occasional,Unknown,3,103,69.11,
+28368331,Snack & treat shoppers,core,Family,7,58,83.99,3.0
+28368348,Drifting away,core,Unknown,12,226,103.57,4.0
+28368350,Home & personal care,core,Unknown,34,3,872.35,2.0
+28368351,Drifting away,core,Unknown,52,283,410.54,4.0
+28368352,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,241,6.369999999999999,
+28368363,Home & personal care,core,Unknown,10,79,48.040000000000006,2.0
+28368378,Loyal regulars,core,Woman,33,9,308.15000000000003,1.0
+28368386,Occasional: new or light,occasional,Unknown,4,34,48.71,
+28368397,Loyal regulars,core,Family,30,4,294.91,1.0
+28368402,Occasional: new or light,occasional,Unknown,4,45,94.57,
+28368407,Drifting away,core,Unknown,20,232,142.39,4.0
+28368408,Occasional: new or light,occasional,Woman,2,158,46.58,
+28368409,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,327,20.36,
+28368414,Fresh-market shoppers,core,Unknown,6,41,95.72,0.0
+28368419,Alcohol buyers,core,Unknown,18,23,196.2,5.0
+28368426,Occasional: new or light,occasional,Unknown,4,139,20.520000000000003,
+28368449,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,214,33.92,
+28368451,Drifting away,core,Family,17,275,520.87,4.0
+28368454,Occasional: new or light,occasional,Unknown,2,15,44.31,
+28368455,Home & personal care,core,Unknown,5,106,67.03,2.0
+28368457,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,230,7.42,
+28368460,Loyal regulars,core,Family,81,12,714.29,1.0
+28368461,Loyal regulars,core,Unknown,24,48,86.29,1.0
+28368473,Fresh-market shoppers,core,Family,26,218,342.49,0.0
+28368475,Home & personal care,core,Family,12,130,245.11,2.0
+28368485,Home & personal care,core,Family,8,111,93.59,2.0
+28368500,Snack & treat shoppers,core,Family,19,68,116.91,3.0
+28368511,Home & personal care,core,Family,41,30,392.77,2.0
+28368513,Home & personal care,core,Woman,17,3,168.85,2.0
+28368521,Drifting away,core,Unknown,14,290,166.14,4.0
+28368525,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,361,23.97,
+28368526,"Occasional: one-time, recent",occasional,Unknown,1,143,18.66,
+28368530,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,356,1.45,
+28368531,Loyal regulars,core,Family,99,12,962.04,1.0
+28368532,Fresh-market shoppers,core,Unknown,11,179,218.15,0.0
+28368536,Drifting away,core,Family,20,258,342.19,4.0
+28368537,Home & personal care,core,Unknown,7,97,161.38,2.0
+28368543,Snack & treat shoppers,core,Unknown,6,137,83.78,3.0
+28368544,Drifting away,core,Unknown,22,188,245.19,4.0
+28368547,Occasional: new or light,occasional,Unknown,2,40,28.96,
+28368549,Loyal regulars,core,Unknown,21,10,340.99,1.0
+28368552,Loyal regulars,core,Family,39,32,820.28,1.0
+28368558,Loyal regulars,core,Unknown,37,31,355.12,1.0
+28368567,Snack & treat shoppers,core,Unknown,11,139,86.78999999999999,3.0
+28368572,Fresh-market shoppers,core,Family,15,41,172.5,0.0
+28368586,Drifting away,core,Unknown,10,197,203.95,4.0
+28368588,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,184,27.67,
+28368593,Occasional: new or light,occasional,Unknown,4,89,25.92,
+28368597,Home & personal care,core,Unknown,11,282,104.05,2.0
+28368599,Fresh-market shoppers,core,Unknown,16,142,191.53,0.0
+28368601,Drifting away,core,Family,31,292,263.08,4.0
+28368609,Loyal regulars,core,Family,18,8,359.16,1.0
+28368610,Drifting away,core,Family,13,293,156.94,4.0
+28368616,Loyal regulars,core,Unknown,102,22,1954.39,1.0
+28368618,Loyal regulars,core,Family,44,61,473.86,1.0
+28368621,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,292,3.98,
+28368635,Home & personal care,core,Family,15,2,320.19,2.0
+28368638,Alcohol buyers,core,Unknown,13,67,191.42,5.0
+28368640,Occasional: new or light,occasional,Family,3,57,24.74,
+28368645,Occasional: lapsed (no visit in 6+ months),occasional,Family,4,289,26.37,
+28368655,Loyal regulars,core,Unknown,111,5,1070.59,1.0
+28368657,Snack & treat shoppers,core,Unknown,25,39,372.13,3.0
+28368660,Loyal regulars,core,Unknown,41,68,630.49,1.0
+28368662,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,205,16.16,
+28368663,Fresh-market shoppers,core,Unknown,10,130,45.37,0.0
+28368667,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,347,0.9,
+28368668,Loyal regulars,core,Family,52,2,682.92,1.0
+28368669,Fresh-market shoppers,core,Family,6,2,51.85,0.0
+28368677,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,197,9.55,
+28368678,Occasional: new or light,occasional,Unknown,4,52,19.14,
+28368680,Loyal regulars,core,Unknown,45,27,583.15,1.0
+28368683,Fresh-market shoppers,core,Unknown,11,12,127.52,0.0
+28368693,Alcohol buyers,core,Woman,13,8,220.92,5.0
+28368696,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,213,8.450000000000001,
+28368706,Snack & treat shoppers,core,Family,11,71,97.46,3.0
+28368731,Occasional: new or light,occasional,Unknown,4,157,18.81,
+28368736,Loyal regulars,core,Family,33,23,372.92,1.0
+28368741,Snack & treat shoppers,core,Unknown,9,22,62.08,3.0
+28368744,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,263,13.06,
+28368746,Loyal regulars,core,Family,74,16,1709.44,1.0
+28368752,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,276,21.41,
+28368758,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,251,21.6,
+28368759,Loyal regulars,core,Unknown,25,12,618.22,1.0
+28368761,Loyal regulars,core,Family,13,2,75.28,1.0
+28368763,Drifting away,core,Family,14,276,258.8,4.0
+28368769,Fresh-market shoppers,core,Family,16,120,252.4,0.0
+28368775,Occasional: new or light,occasional,Unknown,2,159,11.47,
+28368776,Home & personal care,core,Family,16,4,364.21,2.0
+28371902,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,235,7.08,
+28372875,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,218,1.9,
+28378094,"Occasional: one-time, recent",occasional,Unknown,1,117,4.95,
+28381894,Occasional: new or light,occasional,Family,3,81,57.9,
+28385727,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,334,1.04,
+28386110,Snack & treat shoppers,core,Elder,16,10,131.16,3.0
+28386284,Snack & treat shoppers,core,Unknown,7,3,38.18,3.0
+28389332,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,271,20.01,
+28391284,Occasional: new or light,occasional,Unknown,2,92,14.42,
+28391287,Loyal regulars,core,Family,37,34,317.98,1.0
+28391291,Home & personal care,core,Unknown,43,6,716.83,2.0
+28391292,Home & personal care,core,Man,41,5,540.3,2.0
+28391300,Fresh-market shoppers,core,Unknown,8,151,44.71,0.0
+28391301,Loyal regulars,core,Family,172,2,1688.04,1.0
+28391305,Alcohol buyers,core,Unknown,11,12,140.23000000000002,5.0
+28391308,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,334,30.12,
+28391315,Loyal regulars,core,Unknown,50,12,345.94,1.0
+28391317,Home & personal care,core,Couple,29,18,581.17,2.0
+28391326,Loyal regulars,core,Family,69,4,897.03,1.0
+28391329,Alcohol buyers,core,Family,32,95,310.6,5.0
+28391331,Loyal regulars,core,Unknown,38,44,627.96,1.0
+28391333,Loyal regulars,core,Family,54,5,1047.1,1.0
+28391338,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,252,4.19,
+28391341,Occasional: new or light,occasional,Unknown,2,162,28.730000000000004,
+28391349,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,321,40.7,
+28391354,"Occasional: one-time, recent",occasional,Unknown,1,169,10.54,
+28391355,Occasional: new or light,occasional,Family,2,109,26.71,
+28391358,Fresh-market shoppers,core,Unknown,14,4,100.43,0.0
+28391365,Home & personal care,core,Elder,19,2,174.32,2.0
+28391374,"Occasional: one-time, recent",occasional,Unknown,1,109,44.28,
+28391375,Fresh-market shoppers,core,Family,6,150,57.05,0.0
+28391383,"Occasional: one-time, recent",occasional,Family,1,113,39.42,
+28391384,Loyal regulars,core,Family,80,2,821.42,1.0
+28391398,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,307,24.44,
+28391404,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,216,14.04,
+28391413,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,192,67.76,
+28391417,Drifting away,core,Unknown,45,218,892.49,4.0
+28391419,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,335,1.15,
+28391435,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,354,7.27,
+28391445,Fresh-market shoppers,core,Unknown,28,89,201.41,0.0
+28391450,Fresh-market shoppers,core,Unknown,6,12,61.040000000000006,0.0
+28391453,Home & personal care,core,Family,7,76,54.53,2.0
+28391459,Loyal regulars,core,Unknown,51,10,245.79,1.0
+28391460,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,362,6.01,
+28391466,Home & personal care,core,Family,21,136,314.94,2.0
+28391472,Snack & treat shoppers,core,Unknown,5,156,25.47,3.0
+28391473,Loyal regulars,core,Man,49,24,384.83,1.0
+28391478,Fresh-market shoppers,core,Unknown,15,122,354.42,0.0
+28391490,Home & personal care,core,Unknown,7,4,140.65,2.0
+28391502,Loyal regulars,core,Unknown,81,16,970.61,1.0
+28391504,Snack & treat shoppers,core,Unknown,12,107,87.77,3.0
+28391505,Loyal regulars,core,Unknown,91,5,1031.89,1.0
+28391513,Loyal regulars,core,Unknown,23,12,739.53,1.0
+28391517,Loyal regulars,core,Unknown,38,10,348.83,1.0
+28391533,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,285,3.95,
+28391535,Alcohol buyers,core,Unknown,17,288,141.51,5.0
+28391545,Fresh-market shoppers,core,Family,12,25,76.82,0.0
+28391550,Loyal regulars,core,Family,55,10,446.99,1.0
+28391551,Snack & treat shoppers,core,Unknown,12,69,60.78,3.0
+28391565,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,325,30.96,
+28391570,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,247,40.13,
+28391574,Loyal regulars,core,Woman,32,15,412.68,1.0
+28391578,Loyal regulars,core,Woman,54,4,252.97,1.0
+28391583,Fresh-market shoppers,core,Unknown,11,23,82.46000000000001,0.0
+28391591,Snack & treat shoppers,core,Family,63,114,642.86,3.0
+28391593,Loyal regulars,core,Family,54,107,981.22,1.0
+28391601,Drifting away,core,Family,83,198,706.84,4.0
+28391608,Loyal regulars,core,Unknown,52,6,1423.2,1.0
+28391609,Occasional: new or light,occasional,Unknown,2,25,13.57,
+28391612,Snack & treat shoppers,core,Family,9,136,73.13,3.0
+28391625,Loyal regulars,core,Family,70,61,828.97,1.0
+28391633,Snack & treat shoppers,core,Family,11,65,139.09,3.0
+28391635,Fresh-market shoppers,core,Unknown,6,39,109.44,0.0
+28391637,Occasional: new or light,occasional,Unknown,3,162,26.88,
+28391638,Loyal regulars,core,Unknown,42,9,761.8,1.0
+28391641,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,218,12.26,
+28391642,Home & personal care,core,Family,19,4,244.68,2.0
+28391648,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,207,14.46,
+28391649,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,265,5.16,
+28391652,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,206,4.0,
+28391654,Snack & treat shoppers,core,Family,35,108,268.6,3.0
+28391664,Drifting away,core,Family,11,275,108.34,4.0
+28391672,Fresh-market shoppers,core,Family,34,67,293.6,0.0
+28391674,Occasional: new or light,occasional,Family,3,118,56.17,
+28391677,Snack & treat shoppers,core,Unknown,6,226,35.49,3.0
+28391678,Home & personal care,core,Unknown,21,90,191.12,2.0
+28391681,"Occasional: one-time, recent",occasional,Unknown,1,163,9.49,
+28391685,Snack & treat shoppers,core,Unknown,5,97,24.99,3.0
+28391689,"Occasional: one-time, recent",occasional,Unknown,1,142,7.96,
+28391703,Fresh-market shoppers,core,Family,6,298,42.65,0.0
+28391704,Occasional: new or light,occasional,Unknown,4,37,78.22,
+28391713,Loyal regulars,core,Unknown,46,36,314.16,1.0
+28391714,Home & personal care,core,Family,13,9,157.39,2.0
+28391716,Snack & treat shoppers,core,Unknown,6,81,37.36,3.0
+28391724,Loyal regulars,core,Unknown,22,36,695.99,1.0
+28391728,Drifting away,core,Elder,5,230,30.04,4.0
+28391733,Drifting away,core,Woman,122,151,613.27,4.0
+28391745,"Occasional: one-time, recent",occasional,Unknown,1,55,5.68,
+28391748,Snack & treat shoppers,core,Unknown,8,234,88.25,3.0
+28391758,Occasional: new or light,occasional,Man,3,113,109.52,
+28391763,Drifting away,core,Man,13,129,64.94,4.0
+28391767,Occasional: new or light,occasional,Unknown,2,158,10.61,
+28391768,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,362,24.05,
+28391769,Snack & treat shoppers,core,Unknown,11,48,72.93,3.0
+28391770,Fresh-market shoppers,core,Unknown,6,43,37.48,0.0
+28391773,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,296,15.87,
+28393853,"Occasional: one-time, recent",occasional,Unknown,1,13,19.24,
+28398664,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,213,14.07,
+28401431,Loyal regulars,core,Family,25,5,256.51,1.0
+28408483,"Occasional: one-time, recent",occasional,Unknown,1,41,9.22,
+28414516,Fresh-market shoppers,core,Unknown,31,71,85.74,0.0
+28415581,Snack & treat shoppers,core,Unknown,6,51,81.47,3.0
+28416277,Loyal regulars,core,Family,64,10,652.95,1.0
+28416280,Occasional: new or light,occasional,Unknown,2,47,16.24,
+28416284,Snack & treat shoppers,core,Family,9,19,112.64,3.0
+28416286,Home & personal care,core,Unknown,13,16,161.59,2.0
+28416309,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,184,13.31,
+28416314,Occasional: new or light,occasional,Family,3,72,68.60000000000001,
+28416321,Fresh-market shoppers,core,Unknown,6,58,101.81,0.0
+28416333,Loyal regulars,core,Family,39,12,573.1800000000001,1.0
+28416334,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,288,25.79,
+28416340,Loyal regulars,core,Family,67,6,326.09,1.0
+28416346,Occasional: new or light,occasional,Unknown,3,65,52.290000000000006,
+28416356,Snack & treat shoppers,core,Unknown,7,30,81.63,3.0
+28416357,Drifting away,core,Unknown,58,181,448.54,4.0
+28416363,Occasional: new or light,occasional,Family,4,156,14.12,
+28416371,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,200,94.01,
+28416378,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,269,23.63,
+28416391,Occasional: new or light,occasional,Unknown,2,3,14.87,
+28416393,Snack & treat shoppers,core,Unknown,10,255,28.51,3.0
+28416398,Fresh-market shoppers,core,Family,15,48,149.6,0.0
+28416406,Drifting away,core,Family,25,290,334.03,4.0
+28416414,Occasional: new or light,occasional,Unknown,3,8,79.13000000000001,
+28416416,Occasional: new or light,occasional,Unknown,3,129,20.61,
+28416417,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,345,12.56,
+28416418,Loyal regulars,core,Family,44,16,330.08000000000004,1.0
+28416423,Occasional: new or light,occasional,Unknown,2,137,40.63,
+28416426,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,347,0.99,
+28416434,Loyal regulars,core,Unknown,21,46,545.48,1.0
+28416436,Occasional: new or light,occasional,Woman,4,90,63.41,
+28416440,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,226,20.05,
+28416441,Occasional: new or light,occasional,Unknown,2,141,20.38,
+28416448,Snack & treat shoppers,core,Unknown,8,41,48.09,3.0
+28416450,Drifting away,core,Family,25,290,237.13,4.0
+28416454,Drifting away,core,Family,14,295,107.55,4.0
+28416455,Snack & treat shoppers,core,Family,10,2,77.65,3.0
+28416456,Occasional: new or light,occasional,Unknown,3,20,41.8,
+28416466,Home & personal care,core,Unknown,10,41,87.83,2.0
+28416471,Occasional: lapsed (no visit in 6+ months),occasional,Elder,2,297,28.53,
+28416481,Loyal regulars,core,Unknown,60,67,1456.05,1.0
+28416482,Fresh-market shoppers,core,Unknown,7,164,104.83,0.0
+28416485,Occasional: new or light,occasional,Unknown,2,143,28.83,
+28416490,Loyal regulars,core,Unknown,53,2,626.98,1.0
+28416497,Snack & treat shoppers,core,Family,8,80,136.5,3.0
+28416505,Fresh-market shoppers,core,Unknown,13,277,82.65,0.0
+28416507,Home & personal care,core,Unknown,6,8,124.01,2.0
+28416508,Loyal regulars,core,Unknown,25,39,184.15,1.0
+28416511,Fresh-market shoppers,core,Unknown,6,12,67.74,0.0
+28416515,Fresh-market shoppers,core,Woman,33,93,305.14,0.0
+28416525,Fresh-market shoppers,core,Unknown,5,272,58.65,0.0
+28416531,Drifting away,core,Family,37,290,824.7,4.0
+28416534,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,291,12.58,
+28416536,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,194,21.64,
+28416541,Drifting away,core,Family,29,221,818.98,4.0
+28416549,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,188,4.67,
+28416550,"Occasional: one-time, recent",occasional,Unknown,1,52,41.39,
+28416553,Drifting away,core,Man,17,278,416.65,4.0
+28416554,Home & personal care,core,Family,11,71,194.6,2.0
+28416570,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,247,1.99,
+28416573,Alcohol buyers,core,Family,19,57,261.12,5.0
+28416575,Snack & treat shoppers,core,Family,30,59,246.53,3.0
+28416584,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,253,9.34,
+28416591,Loyal regulars,core,Unknown,23,16,225.21,1.0
+28416599,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,360,2.62,
+28416604,Loyal regulars,core,Woman,56,4,962.89,1.0
+28416613,Loyal regulars,core,Family,63,1,701.94,1.0
+28416625,Fresh-market shoppers,core,Family,8,18,97.39,0.0
+28416626,Drifting away,core,Family,30,291,447.35,4.0
+28416633,Drifting away,core,Unknown,10,288,113.96,4.0
+28416636,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,347,4.36,
+28416638,Occasional: lapsed (no visit in 6+ months),occasional,Family,3,232,51.23,
+28416647,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,255,83.67,
+28416649,Snack & treat shoppers,core,Unknown,14,12,101.66,3.0
+28416651,Snack & treat shoppers,core,Unknown,20,24,88.85,3.0
+28416655,Snack & treat shoppers,core,Unknown,6,16,24.7,3.0
+28416657,Home & personal care,core,Family,23,39,432.33,2.0
+28416658,Occasional: new or light,occasional,Unknown,2,135,3.22,
+28416668,Snack & treat shoppers,core,Family,17,4,117.18,3.0
+28416669,Drifting away,core,Unknown,61,211,2011.65,4.0
+28416672,Loyal regulars,core,Unknown,39,2,361.54,1.0
+28416680,Home & personal care,core,Woman,12,31,216.52,2.0
+28416689,Drifting away,core,Unknown,6,286,44.29,4.0
+28416694,Occasional: new or light,occasional,Unknown,2,3,79.13,
+28416696,Snack & treat shoppers,core,Unknown,17,107,248.85,3.0
+28416701,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,362,40.8,
+28416705,Snack & treat shoppers,core,Unknown,6,90,61.87,3.0
+28416719,Occasional: new or light,occasional,Unknown,2,138,14.48,
+28416720,"Occasional: one-time, recent",occasional,Unknown,1,114,12.579999999999998,
+28416726,Drifting away,core,Family,12,193,113.0,4.0
+28416727,Loyal regulars,core,Family,86,67,1000.75,1.0
+28416741,Occasional: new or light,occasional,Unknown,2,61,25.53,
+28416750,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,309,8.64,
+28416755,Fresh-market shoppers,core,Man,24,142,170.11,0.0
+28416761,Alcohol buyers,core,Woman,80,3,1244.29,5.0
+28416771,Loyal regulars,core,Unknown,41,6,624.31,1.0
+28421900,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,208,33.32,
+28422789,Occasional: new or light,occasional,Unknown,2,142,26.96,
+28423712,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,311,1.53,
+28423797,Fresh-market shoppers,core,Unknown,8,153,87.25999999999999,0.0
+28424229,Fresh-market shoppers,core,Family,9,32,117.21,0.0
+28424419,Fresh-market shoppers,core,Unknown,6,261,38.25,0.0
+28425536,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,296,21.51,
+28425556,Snack & treat shoppers,core,Unknown,11,10,114.96,3.0
+28425618,Occasional: new or light,occasional,Unknown,4,18,42.52,
+28425647,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,309,17.31,
+28426900,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,193,22.51,
+28429469,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,275,7.0600000000000005,
+28435896,Loyal regulars,core,Family,49,40,411.26,1.0
+28435998,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,306,36.94,
+28441231,"Occasional: one-time, recent",occasional,Unknown,1,156,1.77,
+28442349,Occasional: new or light,occasional,Unknown,2,65,8.26,
+28444253,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,213,29.86,
+28444570,Fresh-market shoppers,core,Unknown,22,104,242.27,0.0
+28447003,Home & personal care,core,Family,12,67,216.25,2.0
+28450054,Fresh-market shoppers,core,Unknown,7,86,60.65,0.0
+28454033,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,258,0.15,
+28454072,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,232,2.86,
+28454097,Loyal regulars,core,Family,160,4,2606.54,1.0
+28454178,Home & personal care,core,Man,21,27,704.73,2.0
+28462320,Snack & treat shoppers,core,Family,5,181,78.03999999999999,3.0
+28464616,"Occasional: one-time, recent",occasional,Unknown,1,159,12.44,
+28465778,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,206,28.84,
+28465780,Drifting away,core,Unknown,79,162,589.9499999999999,4.0
+28465791,Occasional: new or light,occasional,Unknown,3,36,51.39,
+28465795,Snack & treat shoppers,core,Unknown,5,83,47.11,3.0
+28465804,Occasional: lapsed (no visit in 6+ months),occasional,Elder,1,359,14.81,
+28465810,Snack & treat shoppers,core,Unknown,5,150,48.42,3.0
+28465813,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,212,30.79,
+28465814,Home & personal care,core,Man,28,104,361.62,2.0
+28465816,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,185,27.3,
+28465817,Alcohol buyers,core,Unknown,8,253,104.83,5.0
+28465825,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,212,30.87,
+28465840,Home & personal care,core,Unknown,6,85,89.19999999999999,2.0
+28465845,Loyal regulars,core,Unknown,21,5,466.03,1.0
+28465849,Occasional: new or light,occasional,Unknown,4,25,24.840000000000003,
+28465852,Occasional: new or light,occasional,Unknown,3,104,28.04,
+28465857,Occasional: new or light,occasional,Unknown,3,46,12.17,
+28465861,Loyal regulars,core,Unknown,26,9,316.49,1.0
+28465862,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,297,52.52,
+28465864,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,323,10.8,
+28465867,Loyal regulars,core,Unknown,68,2,476.65,1.0
+28465882,Loyal regulars,core,Family,90,2,782.19,1.0
+28465886,Drifting away,core,Family,24,268,187.83,4.0
+28465889,Alcohol buyers,core,Family,11,20,112.76,5.0
+28465891,Fresh-market shoppers,core,Unknown,6,240,41.64,0.0
+28465892,Fresh-market shoppers,core,Family,12,109,95.39,0.0
+28465894,Snack & treat shoppers,core,Unknown,28,32,448.5,3.0
+28465895,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,246,41.59,
+28465896,Drifting away,core,Family,41,244,358.86,4.0
+28465898,Fresh-market shoppers,core,Unknown,6,275,84.21000000000001,0.0
+28465903,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,183,22.08,
+28465906,Snack & treat shoppers,core,Unknown,7,19,63.16,3.0
+28465912,Occasional: new or light,occasional,Unknown,2,132,14.73,
+28465914,"Occasional: one-time, recent",occasional,Unknown,1,48,5.85,
+28465917,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,356,4.28,
+28465919,Snack & treat shoppers,core,Unknown,19,31,117.33,3.0
+28465920,Loyal regulars,core,Family,38,16,513.59,1.0
+28465930,Home & personal care,core,Family,19,73,234.81,2.0
+28465935,Drifting away,core,Family,38,170,666.03,4.0
+28465944,Home & personal care,core,Unknown,7,100,61.93,2.0
+28465961,Loyal regulars,core,Family,47,57,622.29,1.0
+28465962,Loyal regulars,core,Woman,52,32,805.56,1.0
+28465963,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,310,26.04,
+28465966,Fresh-market shoppers,core,Family,11,64,296.47,0.0
+28465970,Fresh-market shoppers,core,Unknown,9,13,47.13,0.0
+28465973,Loyal regulars,core,Family,74,59,687.19,1.0
+28465976,Fresh-market shoppers,core,Family,7,43,142.17000000000002,0.0
+28469568,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,237,20.11,
+28472575,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,193,6.08,
+28475678,Drifting away,core,Unknown,9,246,81.53,4.0
+28500276,Home & personal care,core,Unknown,11,22,128.69,2.0
+28501731,Fresh-market shoppers,core,Unknown,6,24,49.61,0.0
+28504240,"Occasional: one-time, recent",occasional,Unknown,1,145,20.7,
+28504302,Snack & treat shoppers,core,Family,16,24,166.14,3.0
+28504353,"Occasional: one-time, recent",occasional,Unknown,1,34,29.450000000000003,
+28504475,"Occasional: one-time, recent",occasional,Unknown,1,90,3.44,
+28504582,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,319,7.109999999999999,
+28504726,"Occasional: one-time, recent",occasional,Unknown,1,69,22.27,
+28504776,Home & personal care,core,Unknown,6,144,35.93,2.0
+28504781,Loyal regulars,core,Unknown,20,13,156.49,1.0
+28504782,Occasional: new or light,occasional,Unknown,4,180,34.16,
+28504783,Home & personal care,core,Unknown,17,55,219.1,2.0
+28504786,Drifting away,core,Family,13,88,134.37,4.0
+28504797,Fresh-market shoppers,core,Unknown,6,44,45.63,0.0
+28504810,Loyal regulars,core,Family,56,5,707.48,1.0
+28504811,Drifting away,core,Unknown,13,291,120.18,4.0
+28504814,Fresh-market shoppers,core,Family,25,103,245.65,0.0
+28504816,Snack & treat shoppers,core,Family,10,78,130.11,3.0
+28504818,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,355,8.68,
+28504821,Shared card (excluded),shared_account,Unknown,12279,1,169159.84,
+28504827,Fresh-market shoppers,core,Unknown,6,143,67.02,0.0
+28504828,Drifting away,core,Unknown,44,290,286.87,4.0
+28504830,Snack & treat shoppers,core,Unknown,10,29,99.77,3.0
+28504831,Drifting away,core,Unknown,70,205,949.98,4.0
+28504832,Occasional: new or light,occasional,Unknown,2,113,48.12,
+28504835,Snack & treat shoppers,core,Unknown,7,62,41.24,3.0
+28504836,Fresh-market shoppers,core,Family,21,205,196.51,0.0
+28504837,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,309,5.75,
+28504850,Home & personal care,core,Unknown,14,6,106.85,2.0
+28504858,Snack & treat shoppers,core,Family,13,102,77.91,3.0
+28504860,Occasional: new or light,occasional,Family,4,65,23.07,
+28504863,Loyal regulars,core,Unknown,48,27,738.06,1.0
+28504867,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,208,6.77,
+28504869,Snack & treat shoppers,core,Unknown,6,158,70.25,3.0
+28504870,"Occasional: one-time, recent",occasional,Unknown,1,120,10.78,
+28504871,Drifting away,core,Elder,18,260,147.14,4.0
+28504872,Home & personal care,core,Family,12,5,207.78,2.0
+28504878,Drifting away,core,Family,37,286,360.93,4.0
+28504882,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,234,35.39,
+28504884,Alcohol buyers,core,Unknown,17,4,131.59,5.0
+28504885,Drifting away,core,Unknown,10,157,130.33,4.0
+28504890,Occasional: new or light,occasional,Family,2,68,21.09,
+28504894,Drifting away,core,Unknown,15,212,208.08,4.0
+28504899,Home & personal care,core,Unknown,6,110,36.29,2.0
+28504900,Fresh-market shoppers,core,Unknown,19,69,264.41,0.0
+28504903,Loyal regulars,core,Unknown,48,15,737.35,1.0
+28504909,Occasional: lapsed (no visit in 6+ months),occasional,Family,4,299,41.72,
+28504915,Occasional: lapsed (no visit in 6+ months),occasional,Woman,1,338,0.8,
+28504918,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,262,4.57,
+28504924,Fresh-market shoppers,core,Unknown,5,30,33.93,0.0
+28504928,Loyal regulars,core,Unknown,53,19,395.02,1.0
+28504930,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,360,1.9,
+28504935,Loyal regulars,core,Man,54,12,547.11,1.0
+28504955,Home & personal care,core,Unknown,39,5,948.57,2.0
+28504963,Fresh-market shoppers,core,Unknown,5,233,28.92,0.0
+28504965,Occasional: new or light,occasional,Unknown,4,39,40.06,
+28504967,Home & personal care,core,Woman,14,20,277.34,2.0
+28504982,Home & personal care,core,Unknown,24,177,145.94,2.0
+28504985,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,215,21.97,
+28504986,Occasional: new or light,occasional,Unknown,3,64,8.61,
+28504987,Occasional: lapsed (no visit in 6+ months),occasional,Family,3,222,72.56,
+28504988,Drifting away,core,Elder,41,149,315.42,4.0
+28504989,Drifting away,core,Family,82,240,1035.33,4.0
+28504990,Drifting away,core,Family,70,202,891.31,4.0
+28504998,Fresh-market shoppers,core,Unknown,5,3,24.23,0.0
+28505003,Fresh-market shoppers,core,Unknown,5,164,72.06,0.0
+28505004,Loyal regulars,core,Family,39,72,218.17,1.0
+28505007,Occasional: new or light,occasional,Unknown,3,64,82.75999999999999,
+28505009,Fresh-market shoppers,core,Woman,5,95,72.83,0.0
+28505011,Fresh-market shoppers,core,Unknown,16,106,190.1,0.0
+28505012,Drifting away,core,Unknown,17,251,120.85,4.0
+28505015,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,317,20.86,
+28505022,Fresh-market shoppers,core,Unknown,5,2,47.71,0.0
+28505025,Loyal regulars,core,Unknown,58,3,686.35,1.0
+28505026,Home & personal care,core,Unknown,17,18,381.22,2.0
+28505029,Occasional: lapsed (no visit in 6+ months),occasional,Family,3,193,57.02,
+28505030,Loyal regulars,core,Family,19,45,127.05,1.0
+28505035,Loyal regulars,core,Unknown,35,4,626.51,1.0
+28505036,Home & personal care,core,Family,12,10,129.95,2.0
+28505044,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,197,22.68,
+28505046,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,181,4.41,
+28505050,Fresh-market shoppers,core,Family,8,99,56.09,0.0
+28505055,Loyal regulars,core,Unknown,52,22,504.49,1.0
+28505056,Loyal regulars,core,Unknown,47,6,1000.48,1.0
+28505058,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,318,12.81,
+28505062,Loyal regulars,core,Unknown,29,11,633.26,1.0
+28505065,Loyal regulars,core,Family,34,4,734.99,1.0
+28505070,Drifting away,core,Elder,32,205,978.64,4.0
+28505073,Alcohol buyers,core,Unknown,59,3,353.52,5.0
+28505084,Home & personal care,core,Unknown,69,32,753.95,2.0
+28505090,Fresh-market shoppers,core,Family,44,4,342.65,0.0
+28505091,Drifting away,core,Family,7,109,111.81,4.0
+28505095,Loyal regulars,core,Elder,21,3,404.22,1.0
+28505099,Loyal regulars,core,Family,103,2,1064.22,1.0
+28505100,"Occasional: one-time, recent",occasional,Unknown,1,156,28.3,
+28505105,Loyal regulars,core,Family,77,5,1280.49,1.0
+28505106,Home & personal care,core,Family,8,59,141.88,2.0
+28505109,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,209,19.02,
+28505114,Fresh-market shoppers,core,Unknown,6,32,100.7,0.0
+28505115,Snack & treat shoppers,core,Family,18,34,218.01,3.0
+28505116,Drifting away,core,Family,5,282,113.78,4.0
+28505120,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,275,1.61,
+28505125,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,304,8.73,
+28505127,Alcohol buyers,core,Family,5,118,187.18,5.0
+28505128,Fresh-market shoppers,core,Unknown,9,22,156.57,0.0
+28505136,Drifting away,core,Unknown,21,263,243.62,4.0
+28505144,Fresh-market shoppers,core,Unknown,10,3,118.25,0.0
+28505146,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,255,42.86,
+28505147,Home & personal care,core,Unknown,7,3,66.88000000000001,2.0
+28505148,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,225,3.99,
+28505150,Loyal regulars,core,Unknown,69,9,750.84,1.0
+28505152,Loyal regulars,core,Unknown,58,32,218.58,1.0
+28505154,Home & personal care,core,Family,10,44,122.84,2.0
+28505155,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,214,2.06,
+28505157,Fresh-market shoppers,core,Unknown,17,33,157.53,0.0
+28505162,Fresh-market shoppers,core,Unknown,6,169,74.81,0.0
+28505164,Drifting away,core,Family,43,205,555.15,4.0
+28505165,Fresh-market shoppers,core,Unknown,14,34,141.44,0.0
+28505166,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,346,36.28,
+28505169,Snack & treat shoppers,core,Family,5,233,40.29,3.0
+28505170,Fresh-market shoppers,core,Woman,12,10,263.82,0.0
+28505171,Occasional: new or light,occasional,Unknown,2,177,21.53,
+28505172,Drifting away,core,Family,30,290,345.93,4.0
+28505174,Drifting away,core,Unknown,53,286,650.87,4.0
+28505632,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,353,8.99,
+28512776,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,257,15.98,
+28512990,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,227,4.1,
+28513122,Occasional: new or light,occasional,Unknown,4,107,38.4,
+28514929,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,330,43.8,
+28514973,Drifting away,core,Family,30,295,272.96,4.0
+28515504,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,183,32.44,
+28516672,Occasional: new or light,occasional,Unknown,2,146,2.46,
+28517662,Fresh-market shoppers,core,Unknown,5,59,79.36,0.0
+28519311,Occasional: new or light,occasional,Unknown,3,33,44.36,
+28519324,"Occasional: one-time, recent",occasional,Unknown,1,148,8.69,
+28519343,"Occasional: one-time, recent",occasional,Unknown,1,113,0.68,
+28519649,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,187,11.99,
+28519713,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,181,33.43,
+28521110,Occasional: new or light,occasional,Family,3,88,32.22,
+28523459,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,246,74.05,
+28527835,Alcohol buyers,core,Family,12,163,123.89,5.0
+28528993,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,190,12.57,
+28531481,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,284,24.38,
+28532035,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,332,5.88,
+28532062,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,319,8.9,
+28532332,"Occasional: one-time, recent",occasional,Family,1,32,12.41,
+28545207,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,226,21.32,
+28545394,"Occasional: one-time, recent",occasional,Unknown,1,85,40.04,
+28548436,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,186,7.65,
+28549850,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,316,21.84,
+28550935,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,197,3.0700000000000003,
+28553581,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,356,19.76,
+28553615,"Occasional: one-time, recent",occasional,Family,1,157,16.83,
+28554307,"Occasional: one-time, recent",occasional,Unknown,1,59,1.03,
+28556265,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,355,2.98,
+28557415,Fresh-market shoppers,core,Unknown,7,12,73.22,0.0
+28557468,Fresh-market shoppers,core,Unknown,13,113,229.85,0.0
+28569429,Home & personal care,core,Man,6,232,83.24,2.0
+28571831,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,332,4.29,
+28572018,"Occasional: one-time, recent",occasional,Unknown,1,171,4.07,
+28572092,"Occasional: one-time, recent",occasional,Unknown,1,169,10.6,
+28572183,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,247,2.5,
+28572329,Fresh-market shoppers,core,Unknown,20,116,93.91,0.0
+28575061,"Occasional: one-time, recent",occasional,Unknown,1,142,6.5600000000000005,
+28576441,Occasional: new or light,occasional,Woman,4,34,53.45,
+28576446,Snack & treat shoppers,core,Family,12,143,49.65,3.0
+28577081,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,278,19.18,
+28577121,Home & personal care,core,Elder,22,4,262.93,2.0
+28577201,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,323,7.49,
+28577792,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,299,23.58,
+28579864,Occasional: new or light,occasional,Unknown,2,171,37.510000000000005,
+28584279,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,297,54.61,
+28586816,Drifting away,core,Family,46,240,915.54,4.0
+28587135,"Occasional: one-time, recent",occasional,Unknown,1,18,8.03,
+28588020,Fresh-market shoppers,core,Unknown,5,186,50.04,0.0
+28590440,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,284,8.73,
+28590682,Occasional: new or light,occasional,Unknown,2,104,28.26,
+28591339,Fresh-market shoppers,core,Unknown,5,235,109.74,0.0
+28591876,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,197,47.43,
+28591878,Snack & treat shoppers,core,Woman,7,108,91.26,3.0
+28591879,Occasional: new or light,occasional,Unknown,2,165,22.64,
+28591880,Occasional: new or light,occasional,Family,4,75,76.83,
+28591883,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,361,28.87,
+28591885,Home & personal care,core,Unknown,23,8,558.29,2.0
+28591886,Loyal regulars,core,Family,34,79,346.79,1.0
+28591896,Drifting away,core,Unknown,36,227,275.96,4.0
+28591899,Drifting away,core,Man,20,275,254.71,4.0
+28591909,Fresh-market shoppers,core,Unknown,6,122,47.89,0.0
+28591911,Loyal regulars,core,Woman,30,52,483.17,1.0
+28591914,Home & personal care,core,Unknown,24,12,963.0,2.0
+28591915,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,233,41.14,
+28591918,Loyal regulars,core,Family,93,2,1373.51,1.0
+28591920,Loyal regulars,core,Woman,17,26,522.16,1.0
+28591922,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,347,13.93,
+28591924,Home & personal care,core,Family,6,31,95.68,2.0
+28591928,Snack & treat shoppers,core,Unknown,131,200,1027.48,3.0
+28591929,Drifting away,core,Family,134,192,1013.91,4.0
+28591939,Loyal regulars,core,Family,128,18,1033.3,1.0
+28591940,Loyal regulars,core,Family,145,3,1229.65,1.0
+28591946,Occasional: new or light,occasional,Unknown,2,89,6.99,
+28591949,Drifting away,core,Family,29,205,352.33,4.0
+28591961,Drifting away,core,Unknown,46,180,422.46,4.0
+28591962,Loyal regulars,core,Unknown,26,52,398.36,1.0
+28591966,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,304,6.83,
+28591974,Snack & treat shoppers,core,Family,47,23,429.78,3.0
+28592076,Loyal regulars,core,Family,36,10,370.37,1.0
+28592077,Fresh-market shoppers,core,Family,12,58,148.59,0.0
+28592078,Loyal regulars,core,Unknown,31,30,280.75,1.0
+28592081,Loyal regulars,core,Family,77,2,602.46,1.0
+28592082,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,299,26.72,
+28592083,Fresh-market shoppers,core,Family,14,13,224.15,0.0
+28592084,Alcohol buyers,core,Family,44,286,1323.51,5.0
+28592085,Fresh-market shoppers,core,Family,6,155,164.07,0.0
+28592086,Fresh-market shoppers,core,Family,14,40,280.69,0.0
+28592087,Drifting away,core,Elder,25,282,527.58,4.0
+28592089,Drifting away,core,Family,43,293,359.40000000000003,4.0
+28592091,Fresh-market shoppers,core,Family,6,79,102.27,0.0
+28592095,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,305,9.36,
+28592097,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,277,10.17,
+28592103,Loyal regulars,core,Family,23,37,726.75,1.0
+28592107,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,260,3.78,
+28592109,Fresh-market shoppers,core,Unknown,10,104,127.28,0.0
+28592110,Fresh-market shoppers,core,Family,16,10,316.41,0.0
+28592111,Occasional: new or light,occasional,Unknown,4,152,65.81,
+28592112,"Occasional: one-time, recent",occasional,Unknown,1,109,7.199999999999999,
+28592118,Home & personal care,core,Family,7,81,30.81,2.0
+28592119,Occasional: new or light,occasional,Unknown,4,159,24.43,
+28592121,Drifting away,core,Unknown,28,286,416.42,4.0
+28592124,"Occasional: one-time, recent",occasional,Unknown,1,109,10.49,
+28592125,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,313,6.35,
+28592127,Occasional: new or light,occasional,Unknown,3,72,31.53,
+28592129,Loyal regulars,core,Family,25,57,489.74,1.0
+28592130,Loyal regulars,core,Family,52,4,553.89,1.0
+28592132,Drifting away,core,Family,39,272,563.97,4.0
+28592133,Loyal regulars,core,Elder,57,29,947.74,1.0
+28592136,Home & personal care,core,Elder,5,120,58.86,2.0
+28592137,Loyal regulars,core,Unknown,35,31,320.22,1.0
+28592141,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,304,7.12,
+28592143,Occasional: new or light,occasional,Man,3,156,35.53,
+28592147,Fresh-market shoppers,core,Unknown,14,24,169.53,0.0
+28592149,Snack & treat shoppers,core,Family,7,131,127.37,3.0
+28592150,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,197,20.15,
+28592151,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,219,34.82,
+28592152,Snack & treat shoppers,core,Unknown,19,88,156.07,3.0
+28592153,Loyal regulars,core,Unknown,24,2,182.69,1.0
+28592154,Loyal regulars,core,Family,70,89,1714.87,1.0
+28592155,Occasional: new or light,occasional,Family,3,141,123.62,
+28592161,Home & personal care,core,Unknown,8,34,49.17,2.0
+28592162,Drifting away,core,Unknown,17,295,189.6,4.0
+28592167,Home & personal care,core,Family,35,108,353.59,2.0
+28592169,Snack & treat shoppers,core,Unknown,30,13,261.65,3.0
+28592171,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,192,73.51,
+28592172,Fresh-market shoppers,core,Family,6,100,65.69,0.0
+28592174,Drifting away,core,Unknown,27,241,130.36,4.0
+28592471,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,274,4.7,
+28592565,Home & personal care,core,Unknown,10,138,151.62,2.0
+28593246,Occasional: new or light,occasional,Family,2,93,17.63,
+28596847,Occasional: new or light,occasional,Unknown,2,145,57.41,
+28596881,Fresh-market shoppers,core,Family,9,66,74.55,0.0
+28596948,"Occasional: one-time, recent",occasional,Unknown,1,85,2.1,
+28598277,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,309,13.49,
+28598278,Home & personal care,core,Family,9,43,216.57,2.0
+28598279,Loyal regulars,core,Family,36,2,916.14,1.0
+28598281,Loyal regulars,core,Unknown,36,16,225.93,1.0
+28598282,Drifting away,core,Unknown,19,257,88.49,4.0
+28598286,Snack & treat shoppers,core,Family,16,150,131.5,3.0
+28598288,Fresh-market shoppers,core,Unknown,8,65,228.77,0.0
+28598293,Home & personal care,core,Woman,14,46,393.12,2.0
+28598295,Drifting away,core,Family,15,291,247.85,4.0
+28598297,Home & personal care,core,Unknown,5,40,93.01,2.0
+28598298,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,337,15.52,
+28598301,Loyal regulars,core,Unknown,34,13,563.49,1.0
+28598302,Drifting away,core,Family,75,135,870.0,4.0
+28598305,Fresh-market shoppers,core,Unknown,22,38,258.0,0.0
+28598306,Loyal regulars,core,Unknown,53,4,1236.89,1.0
+28598308,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,192,12.02,
+28598313,Drifting away,core,Family,25,288,578.64,4.0
+28598314,Loyal regulars,core,Family,34,30,378.6,1.0
+28598315,"Occasional: one-time, recent",occasional,Family,1,104,12.69,
+28598316,Fresh-market shoppers,core,Family,10,145,212.16,0.0
+28598318,"Occasional: one-time, recent",occasional,Unknown,1,5,23.49,
+28598319,Home & personal care,core,Family,7,95,48.47,2.0
+28598320,Loyal regulars,core,Family,33,6,605.79,1.0
+28598322,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,277,23.24,
+28598323,Drifting away,core,Unknown,14,183,108.28,4.0
+28598327,Snack & treat shoppers,core,Elder,16,146,164.21,3.0
+28598328,Fresh-market shoppers,core,Unknown,9,31,99.81,0.0
+28598331,Loyal regulars,core,Unknown,38,5,2353.4,1.0
+28598334,Occasional: new or light,occasional,Unknown,2,2,25.21,
+28598336,"Occasional: one-time, recent",occasional,Unknown,1,59,15.4,
+28598340,Occasional: new or light,occasional,Family,4,88,72.1,
+28598350,Occasional: new or light,occasional,Couple,4,40,93.72,
+28598352,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,304,6.34,
+28598353,Loyal regulars,core,Unknown,68,26,319.66,1.0
+28598357,Loyal regulars,core,Family,122,4,694.76,1.0
+28598358,Drifting away,core,Family,18,274,216.14,4.0
+28598362,Fresh-market shoppers,core,Unknown,6,113,142.8,0.0
+28598364,Fresh-market shoppers,core,Unknown,24,132,451.1,0.0
+28598367,Drifting away,core,Family,14,165,127.0,4.0
+28598369,Home & personal care,core,Elder,7,148,367.95,2.0
+28598370,Loyal regulars,core,Unknown,22,8,437.36,1.0
+28598372,Snack & treat shoppers,core,Unknown,37,3,329.43,3.0
+28598373,Fresh-market shoppers,core,Unknown,10,151,46.05,0.0
+28598374,Drifting away,core,Unknown,24,279,303.72,4.0
+28598375,Occasional: new or light,occasional,Unknown,2,117,11.52,
+28600037,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,267,148.95,
+28604303,Fresh-market shoppers,core,Family,15,100,152.47,0.0
+28606149,Occasional: new or light,occasional,Unknown,2,43,17.380000000000003,
+28606239,Occasional: new or light,occasional,Unknown,3,58,16.08,
+28609809,Occasional: new or light,occasional,Family,3,150,13.98,
+28613764,Occasional: new or light,occasional,Unknown,2,156,19.67,
+28619013,Occasional: new or light,occasional,Family,2,180,54.67,
+28620155,Occasional: new or light,occasional,Unknown,4,72,41.29,
+28620449,Drifting away,core,Unknown,13,293,114.01,4.0
+28620523,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,235,10.68,
+28620561,Occasional: new or light,occasional,Unknown,3,46,23.46,
+28622430,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,310,6.77,
+28622633,Fresh-market shoppers,core,Unknown,15,235,86.6,0.0
+28623373,Loyal regulars,core,Unknown,23,65,183.47,1.0
+28626135,Loyal regulars,core,Family,51,30,686.26,1.0
+28627561,Occasional: new or light,occasional,Unknown,2,51,22.23,
+28628825,"Occasional: one-time, recent",occasional,Unknown,1,136,5.1,
+28699125,"Occasional: one-time, recent",occasional,Unknown,1,27,27.84,
+28699274,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,363,14.59,
+28700919,"Occasional: one-time, recent",occasional,Unknown,1,38,2.01,
+28703701,Occasional: new or light,occasional,Unknown,3,137,17.64,
+28703968,Fresh-market shoppers,core,Unknown,7,88,70.63,0.0
+28704615,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,229,1.6,
+28704662,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,270,4.12,
+28704717,Home & personal care,core,Family,17,16,293.16,2.0
+28704748,"Occasional: one-time, recent",occasional,Unknown,1,31,5.13,
+28708566,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,285,17.06,
+28709698,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,212,7.08,
+28713605,"Occasional: one-time, recent",occasional,Unknown,1,19,5.23,
+28713778,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,252,23.23,
+28713779,Drifting away,core,Family,33,178,647.22,4.0
+28713780,Home & personal care,core,Unknown,10,2,212.19,2.0
+28713781,Loyal regulars,core,Family,51,2,381.56,1.0
+28713785,Fresh-market shoppers,core,Family,24,96,270.61,0.0
+28713787,Home & personal care,core,Unknown,8,33,54.010000000000005,2.0
+28713788,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,261,7.439999999999999,
+28713792,Fresh-market shoppers,core,Unknown,7,25,75.15,0.0
+28713794,Fresh-market shoppers,core,Unknown,14,85,209.95,0.0
+28713797,Loyal regulars,core,Unknown,21,62,441.92,1.0
+28713798,Fresh-market shoppers,core,Unknown,10,45,85.14,0.0
+28713799,Fresh-market shoppers,core,Unknown,16,6,377.31,0.0
+28713801,Loyal regulars,core,Family,17,5,177.86,1.0
+28713805,Fresh-market shoppers,core,Family,12,24,51.93,0.0
+28713806,Drifting away,core,Family,36,279,428.37,4.0
+28713809,Occasional: new or light,occasional,Unknown,2,16,33.97,
+28713814,Loyal regulars,core,Unknown,31,72,287.82,1.0
+28713816,Home & personal care,core,Family,8,9,295.89,2.0
+28713819,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,206,5.24,
+28713820,Drifting away,core,Unknown,24,263,183.98,4.0
+28713821,Drifting away,core,Unknown,7,277,132.67000000000002,4.0
+28713822,Loyal regulars,core,Family,87,3,1140.18,1.0
+28713825,Loyal regulars,core,Family,78,12,680.86,1.0
+28713826,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,331,70.83,
+28713832,Snack & treat shoppers,core,Unknown,20,68,154.51,3.0
+28713833,Drifting away,core,Family,46,187,892.07,4.0
+28713834,"Occasional: one-time, recent",occasional,Unknown,1,108,43.21,
+28713835,Fresh-market shoppers,core,Unknown,17,19,216.86,0.0
+28713837,Home & personal care,core,Unknown,9,22,67.21000000000001,2.0
+28713841,Loyal regulars,core,Unknown,54,22,816.61,1.0
+28713843,Fresh-market shoppers,core,Family,10,40,167.98000000000002,0.0
+28713844,Loyal regulars,core,Family,50,1,1204.44,1.0
+28713846,Occasional: lapsed (no visit in 6+ months),occasional,Family,3,190,69.41,
+28713847,Home & personal care,core,Unknown,13,23,250.01,2.0
+28713851,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,265,17.380000000000003,
+28713854,Snack & treat shoppers,core,Unknown,20,268,226.57,3.0
+28713855,Occasional: new or light,occasional,Unknown,2,26,42.290000000000006,
+28713858,Alcohol buyers,core,Unknown,5,306,50.33,5.0
+28713860,Fresh-market shoppers,core,Unknown,9,50,144.58,0.0
+28713861,Occasional: new or light,occasional,Unknown,4,101,30.61,
+28713862,Drifting away,core,Family,20,293,362.4,4.0
+28713863,Loyal regulars,core,Man,52,85,566.47,1.0
+28713865,Fresh-market shoppers,core,Family,7,4,195.91,0.0
+28713867,Occasional: new or light,occasional,Woman,3,80,17.41,
+28713868,Home & personal care,core,Unknown,20,11,144.47,2.0
+28713869,Fresh-market shoppers,core,Family,10,16,94.51,0.0
+28713873,Snack & treat shoppers,core,Family,11,46,84.97999999999999,3.0
+28713874,Alcohol buyers,core,Woman,5,166,26.69,5.0
+28713877,Loyal regulars,core,Unknown,22,3,395.92,1.0
+28713879,Loyal regulars,core,Family,64,10,475.3,1.0
+28713882,"Occasional: one-time, recent",occasional,Unknown,1,159,13.61,
+28713883,Fresh-market shoppers,core,Unknown,5,68,85.56,0.0
+28713885,Occasional: new or light,occasional,Unknown,4,59,54.96,
+28713886,Snack & treat shoppers,core,Family,6,12,103.36,3.0
+28713890,Snack & treat shoppers,core,Family,5,159,39.56,3.0
+28713893,"Occasional: one-time, recent",occasional,Unknown,1,114,4.27,
+28713894,Occasional: new or light,occasional,Unknown,2,37,21.73,
+28713900,Loyal regulars,core,Unknown,86,87,680.02,1.0
+28713901,Fresh-market shoppers,core,Unknown,23,5,139.85,0.0
+28713902,Occasional: new or light,occasional,Unknown,3,62,77.72,
+28713903,Drifting away,core,Woman,6,201,61.18,4.0
+28713904,Occasional: lapsed (no visit in 6+ months),occasional,Family,3,255,58.150000000000006,
+28713909,Fresh-market shoppers,core,Family,6,180,150.34,0.0
+28713914,Occasional: new or light,occasional,Unknown,4,27,39.41,
+28713918,Occasional: new or light,occasional,Unknown,4,69,33.55,
+28713919,Loyal regulars,core,Unknown,22,6,277.59000000000003,1.0
+28713921,Drifting away,core,Unknown,49,290,491.72,4.0
+28713925,Home & personal care,core,Unknown,12,114,117.26,2.0
+28713926,Snack & treat shoppers,core,Family,10,50,186.44,3.0
+28713927,Drifting away,core,Unknown,17,281,116.76,4.0
+28713930,Occasional: lapsed (no visit in 6+ months),occasional,Family,4,281,83.75,
+28713936,Loyal regulars,core,Family,35,12,644.26,1.0
+28713937,Home & personal care,core,Elder,16,65,253.31,2.0
+28713941,Snack & treat shoppers,core,Woman,7,24,39.71,3.0
+28713946,Snack & treat shoppers,core,Family,5,54,35.12,3.0
+28713949,Loyal regulars,core,Family,26,10,453.63,1.0
+28713951,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,351,5.75,
+28713952,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,356,6.19,
+28713956,Home & personal care,core,Unknown,12,93,124.47,2.0
+28713959,Home & personal care,core,Unknown,5,129,95.34,2.0
+28713960,Fresh-market shoppers,core,Family,9,58,259.74,0.0
+28713961,Snack & treat shoppers,core,Family,19,34,79.53999999999999,3.0
+28713963,Snack & treat shoppers,core,Family,8,111,70.87,3.0
+28713967,Snack & treat shoppers,core,Unknown,16,116,161.05,3.0
+28713969,Home & personal care,core,Family,17,6,193.35,2.0
+28713971,Snack & treat shoppers,core,Elder,8,146,65.86,3.0
+28713979,Loyal regulars,core,Unknown,33,3,289.43,1.0
+28713981,Fresh-market shoppers,core,Unknown,7,2,63.81,0.0
+28713982,Fresh-market shoppers,core,Family,8,148,229.7,0.0
+28713985,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,360,8.17,
+28713990,Drifting away,core,Unknown,24,256,578.03,4.0
+28713997,Alcohol buyers,core,Unknown,69,3,745.62,5.0
+28714005,Loyal regulars,core,Woman,30,87,350.59000000000003,1.0
+28714006,Loyal regulars,core,Unknown,21,8,472.54,1.0
+28714008,Drifting away,core,Family,17,257,130.41,4.0
+28714009,Loyal regulars,core,Family,35,4,244.89,1.0
+28714011,Drifting away,core,Unknown,25,202,594.13,4.0
+28714015,Occasional: new or light,occasional,Unknown,3,155,17.490000000000002,
+28714018,Alcohol buyers,core,Family,15,57,559.33,5.0
+28714019,"Occasional: one-time, recent",occasional,Unknown,1,37,6.180000000000001,
+28714021,Snack & treat shoppers,core,Unknown,24,37,225.41,3.0
+28714022,Home & personal care,core,Man,11,5,70.98,2.0
+28714023,Loyal regulars,core,Family,26,57,349.22,1.0
+28714026,Drifting away,core,Family,12,186,235.93,4.0
+28714027,"Occasional: one-time, recent",occasional,Unknown,1,120,6.13,
+28714028,Occasional: new or light,occasional,Unknown,3,99,20.49,
+28714029,Occasional: new or light,occasional,Unknown,2,114,21.55,
+28714030,Home & personal care,core,Unknown,11,26,69.25999999999999,2.0
+28714033,Occasional: new or light,occasional,Unknown,3,110,32.02,
+28714035,Fresh-market shoppers,core,Elder,9,9,109.87,0.0
+28714039,Drifting away,core,Unknown,29,290,430.18,4.0
+28714041,Drifting away,core,Elder,14,159,148.4,4.0
+28714042,Loyal regulars,core,Unknown,30,2,405.24,1.0
+28714045,Drifting away,core,Unknown,14,293,112.89,4.0
+28714050,Occasional: new or light,occasional,Unknown,2,13,60.25,
+28714051,Fresh-market shoppers,core,Unknown,15,59,135.65,0.0
+28714053,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,275,12.260000000000002,
+28714056,Fresh-market shoppers,core,Woman,24,109,360.51,0.0
+28714057,Alcohol buyers,core,Unknown,145,8,872.8100000000001,5.0
+28714059,Loyal regulars,core,Family,49,34,417.02,1.0
+28714060,Fresh-market shoppers,core,Family,29,150,1362.18,0.0
+28714062,Loyal regulars,core,Family,39,118,499.55,1.0
+28714067,Fresh-market shoppers,core,Unknown,34,13,214.74,0.0
+28714068,Loyal regulars,core,Family,33,106,222.08,1.0
+28714073,Home & personal care,core,Unknown,9,34,196.45,2.0
+28714074,Alcohol buyers,core,Unknown,12,45,202.89,5.0
+28714075,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,221,5.53,
+28714078,"Occasional: one-time, recent",occasional,Unknown,1,144,16.35,
+28714079,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,317,16.09,
+28714080,Loyal regulars,core,Unknown,67,4,550.78,1.0
+28714081,Drifting away,core,Family,35,214,329.42,4.0
+28714082,Drifting away,core,Unknown,79,197,641.21,4.0
+28714083,Drifting away,core,Family,128,200,952.45,4.0
+28714086,Loyal regulars,core,Family,44,68,898.5600000000001,1.0
+28714087,Home & personal care,core,Family,27,142,332.47,2.0
+28714089,Home & personal care,core,Family,17,67,279.94,2.0
+28714090,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,305,16.86,
+28714091,Home & personal care,core,Family,11,4,237.39,2.0
+28714092,Home & personal care,core,Family,29,30,384.42,2.0
+28714094,Occasional: lapsed (no visit in 6+ months),occasional,Family,4,267,126.69,
+28714096,Snack & treat shoppers,core,Unknown,6,90,41.75,3.0
+28714099,Snack & treat shoppers,core,Family,22,32,116.89,3.0
+28714104,Snack & treat shoppers,core,Family,20,79,95.83,3.0
+28714105,Fresh-market shoppers,core,Unknown,28,158,91.89,0.0
+28714106,Loyal regulars,core,Family,20,10,494.31,1.0
+28714112,Fresh-market shoppers,core,Unknown,10,3,65.12,0.0
+28714113,Occasional: lapsed (no visit in 6+ months),occasional,Elder,3,260,46.97,
+28714115,Occasional: new or light,occasional,Elder,2,173,33.95,
+28714119,Fresh-market shoppers,core,Unknown,7,211,53.0,0.0
+28714122,Loyal regulars,core,Family,49,66,1009.49,1.0
+28714124,Occasional: new or light,occasional,Unknown,2,47,27.4,
+28714125,Alcohol buyers,core,Unknown,8,19,150.22,5.0
+28714126,Drifting away,core,Family,6,316,103.06,4.0
+28714130,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,289,40.27,
+28714131,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,253,3.58,
+28714132,"Occasional: one-time, recent",occasional,Unknown,1,128,9.7,
+28714133,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,260,14.18,
+28714135,"Occasional: one-time, recent",occasional,Unknown,1,143,9.26,
+28714137,Loyal regulars,core,Man,41,62,701.58,1.0
+28714138,Home & personal care,core,Unknown,7,43,76.46,2.0
+28714139,Loyal regulars,core,Unknown,27,9,492.99,1.0
+28714143,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,245,38.24,
+28714145,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,209,19.18,
+28714146,Home & personal care,core,Unknown,21,6,335.03000000000003,2.0
+28714147,Loyal regulars,core,Unknown,27,5,155.58,1.0
+28714148,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,352,1.16,
+28714149,Fresh-market shoppers,core,Elder,21,69,157.57,0.0
+28714151,Occasional: new or light,occasional,Unknown,2,12,22.9,
+28714152,Drifting away,core,Family,17,195,153.11,4.0
+28714153,Fresh-market shoppers,core,Family,15,74,130.75,0.0
+28714155,Loyal regulars,core,Unknown,28,3,243.11,1.0
+28714156,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,352,5.55,
+28714158,Loyal regulars,core,Family,63,99,744.27,1.0
+28714160,Drifting away,core,Woman,55,164,707.35,4.0
+28714161,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,206,5.66,
+28714163,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,195,13.71,
+28714164,Home & personal care,core,Unknown,10,30,107.27,2.0
+28714165,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,332,9.21,
+28714166,Fresh-market shoppers,core,Unknown,17,9,196.11,0.0
+28714168,Home & personal care,core,Family,8,136,81.01,2.0
+28714170,Home & personal care,core,Family,13,132,154.56,2.0
+28714171,Loyal regulars,core,Unknown,73,4,1025.54,1.0
+28714173,Loyal regulars,core,Unknown,28,50,755.22,1.0
+28714176,Home & personal care,core,Family,18,5,337.39,2.0
+28714177,Loyal regulars,core,Family,63,19,849.45,1.0
+28714178,Loyal regulars,core,Elder,24,3,190.26,1.0
+28714185,Drifting away,core,Unknown,19,177,396.91,4.0
+28714189,Home & personal care,core,Unknown,5,31,70.16,2.0
+28714191,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,187,7.48,
+28714193,Loyal regulars,core,Unknown,89,31,793.47,1.0
+28714194,Snack & treat shoppers,core,Family,17,127,92.16,3.0
+28714196,Loyal regulars,core,Unknown,65,2,1257.91,1.0
+28714198,Fresh-market shoppers,core,Family,7,106,127.53,0.0
+28714200,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,337,47.45,
+28714202,Home & personal care,core,Family,5,215,64.72,2.0
+28714204,Fresh-market shoppers,core,Family,15,62,85.58,0.0
+28714211,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,332,2.86,
+28714222,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,233,13.28,
+28714225,Home & personal care,core,Woman,20,89,299.47,2.0
+28714226,Alcohol buyers,core,Unknown,13,291,145.29000000000002,5.0
+28714234,Home & personal care,core,Unknown,15,3,143.35,2.0
+28714237,Drifting away,core,Elder,32,235,528.46,4.0
+28714238,Loyal regulars,core,Family,32,2,483.05,1.0
+28714242,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,260,12.46,
+28714244,Loyal regulars,core,Unknown,54,32,297.92,1.0
+28714246,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,305,10.68,
+28714249,Occasional: lapsed (no visit in 6+ months),occasional,Family,3,316,59.5,
+28714250,Fresh-market shoppers,core,Unknown,8,127,48.46,0.0
+28714251,Drifting away,core,Unknown,45,178,201.18,4.0
+28714254,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,252,28.200000000000003,
+28714256,Home & personal care,core,Unknown,6,207,80.26,2.0
+28714258,Snack & treat shoppers,core,Unknown,16,87,95.84,3.0
+28714259,Loyal regulars,core,Family,82,2,1008.61,1.0
+28714260,Loyal regulars,core,Unknown,98,36,573.68,1.0
+28714261,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,351,41.2,
+28714263,Loyal regulars,core,Family,112,4,1262.22,1.0
+28714265,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,248,47.62,
+28714266,Snack & treat shoppers,core,Unknown,18,2,131.04,3.0
+28714267,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,296,30.580000000000005,
+28714268,Home & personal care,core,Family,14,62,185.75,2.0
+28714272,Home & personal care,core,Elder,26,4,301.23,2.0
+28714273,Drifting away,core,Unknown,16,197,173.23,4.0
+28714274,Snack & treat shoppers,core,Unknown,20,197,463.47,3.0
+28715296,"Occasional: one-time, recent",occasional,Unknown,1,64,39.6,
+28715459,"Occasional: one-time, recent",occasional,Unknown,1,85,17.02,
+28715548,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,245,3.71,
+28716128,Occasional: new or light,occasional,Unknown,4,136,34.33,
+28717431,"Occasional: one-time, recent",occasional,Unknown,1,137,7.59,
+28717711,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,360,4.1,
+28719782,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,302,55.46,
+28721818,Fresh-market shoppers,core,Unknown,5,88,64.21000000000001,0.0
+28722033,Fresh-market shoppers,core,Unknown,7,72,42.03,0.0
+28723299,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,227,24.36,
+28723545,Occasional: new or light,occasional,Unknown,4,19,25.380000000000003,
+28723554,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,244,10.9,
+28723701,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,204,13.4,
+28723729,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,274,11.98,
+28724285,"Occasional: one-time, recent",occasional,Family,1,148,50.71,
+28724289,"Occasional: one-time, recent",occasional,Unknown,1,67,1.69,
+28727360,Snack & treat shoppers,core,Family,25,5,191.7,3.0
+28730747,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,198,21.69,
+28733636,Loyal regulars,core,Family,43,11,397.12,1.0
+28734385,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,289,5.84,
+28736473,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,244,47.870000000000005,
+28736492,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,215,17.580000000000002,
+28736552,Occasional: lapsed (no visit in 6+ months),occasional,Elder,1,253,3.05,
+28736564,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,349,43.71,
+28736674,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,223,36.04,
+28736796,Fresh-market shoppers,core,Unknown,12,94,163.22,0.0
+28736842,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,360,10.18,
+28737338,"Occasional: one-time, recent",occasional,Unknown,1,155,18.68,
+28739110,Occasional: lapsed (no visit in 6+ months),occasional,Man,1,305,9.63,
+28739737,Occasional: new or light,occasional,Unknown,2,114,16.25,
+28740831,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,316,21.2,
+28740948,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,290,0.7,
+28740981,"Occasional: one-time, recent",occasional,Unknown,1,50,9.84,
+28741088,Occasional: new or light,occasional,Family,4,59,43.24,
+28741273,"Occasional: one-time, recent",occasional,Family,1,61,15.16,
+28742877,Occasional: new or light,occasional,Family,3,150,34.510000000000005,
+28746611,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,185,15.260000000000002,
+28749347,Loyal regulars,core,Family,22,48,190.9,1.0
+28749690,Loyal regulars,core,Unknown,21,20,170.78,1.0
+28749983,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,199,22.49,
+28750126,Occasional: new or light,occasional,Unknown,2,116,23.01,
+28750282,Occasional: new or light,occasional,Unknown,4,141,51.09,
+28753102,"Occasional: one-time, recent",occasional,Unknown,1,141,8.02,
+28753527,Loyal regulars,core,Unknown,28,39,302.0,1.0
+28755529,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,277,4.08,
+28756714,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,181,5.930000000000001,
+28756966,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,360,26.7,
+28757471,"Occasional: one-time, recent",occasional,Unknown,1,142,19.67,
+28799699,Snack & treat shoppers,core,Unknown,27,11,389.08,3.0
+28801266,Occasional: new or light,occasional,Elder,2,131,19.27,
+28802607,Fresh-market shoppers,core,Family,16,2,165.86,0.0
+28803217,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,221,4.3100000000000005,
+28803341,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,262,7.56,
+28804730,Occasional: new or light,occasional,Unknown,3,178,15.989999999999998,
+28806402,"Occasional: one-time, recent",occasional,Unknown,1,129,28.73,
+28806424,Fresh-market shoppers,core,Family,17,4,323.22,0.0
+28806549,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,316,1.99,
+28806560,Occasional: new or light,occasional,Unknown,2,83,20.51,
+28806923,Snack & treat shoppers,core,Family,5,73,41.15,3.0
+28806972,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,255,4.46,
+28807377,Snack & treat shoppers,core,Unknown,7,40,68.05,3.0
+28808419,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,313,25.1,
+28808432,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,306,12.56,
+28808453,Occasional: lapsed (no visit in 6+ months),occasional,Man,1,317,18.0,
+28808538,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,354,10.98,
+28808739,Occasional: new or light,occasional,Unknown,2,87,18.380000000000003,
+28815436,Fresh-market shoppers,core,Unknown,7,78,132.45,0.0
+28815778,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,247,190.38,
+28821444,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,253,48.01,
+28821791,Snack & treat shoppers,core,Family,12,2,108.71,3.0
+28825418,"Occasional: one-time, recent",occasional,Unknown,1,117,4.3,
+28825943,Home & personal care,core,Unknown,11,10,129.7,2.0
+28827564,Fresh-market shoppers,core,Family,10,19,85.72,0.0
+28828674,Alcohol buyers,core,Family,34,16,269.21,5.0
+28829730,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,330,12.79,
+28833184,Snack & treat shoppers,core,Unknown,12,121,90.65,3.0
+28840672,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,337,14.07,
+28841271,Occasional: new or light,occasional,Unknown,2,121,17.83,
+28844635,Drifting away,core,Family,5,245,113.36,4.0
+28845329,Drifting away,core,Family,31,178,381.34,4.0
+28845787,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,219,4.04,
+28846761,"Occasional: one-time, recent",occasional,Unknown,1,2,11.43,
+28852198,Alcohol buyers,core,Unknown,5,257,291.26,5.0
+28854008,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,275,9.59,
+28854090,Occasional: new or light,occasional,Woman,2,101,12.22,
+28854092,Fresh-market shoppers,core,Family,6,5,101.17,0.0
+28854098,Loyal regulars,core,Unknown,27,51,223.22,1.0
+28854100,Drifting away,core,Unknown,10,263,64.68,4.0
+28854105,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,306,2.58,
+28854108,Home & personal care,core,Man,11,55,479.28,2.0
+28854109,Loyal regulars,core,Unknown,37,34,298.55,1.0
+28854111,Drifting away,core,Family,23,286,251.13,4.0
+28854112,Loyal regulars,core,Unknown,30,82,175.75,1.0
+28854113,Snack & treat shoppers,core,Unknown,10,8,145.1,3.0
+28854115,Fresh-market shoppers,core,Family,24,114,155.1,0.0
+28854117,"Occasional: one-time, recent",occasional,Unknown,1,96,7.439999999999999,
+28854118,Occasional: new or light,occasional,Family,4,72,71.12,
+28854119,Fresh-market shoppers,core,Family,22,60,219.8,0.0
+28854127,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,337,18.33,
+28854128,Home & personal care,core,Unknown,8,20,172.27,2.0
+28854132,Loyal regulars,core,Family,67,79,649.72,1.0
+28854135,Fresh-market shoppers,core,Unknown,10,102,150.61,0.0
+28854136,Loyal regulars,core,Family,48,30,688.99,1.0
+28854138,Loyal regulars,core,Unknown,38,18,329.9,1.0
+28854139,Occasional: lapsed (no visit in 6+ months),occasional,Woman,4,295,138.66,
+28854142,Drifting away,core,Unknown,44,286,516.11,4.0
+28854145,Alcohol buyers,core,Unknown,18,44,149.35,5.0
+28854146,"Occasional: one-time, recent",occasional,Unknown,1,120,9.82,
+28854150,Home & personal care,core,Unknown,6,209,98.74,2.0
+28854152,Fresh-market shoppers,core,Unknown,5,50,165.49,0.0
+28854158,"Occasional: one-time, recent",occasional,Unknown,1,111,30.06,
+28854159,Drifting away,core,Family,92,195,1277.54,4.0
+28854162,Fresh-market shoppers,core,Unknown,5,38,56.72,0.0
+28854168,Loyal regulars,core,Family,59,11,518.83,1.0
+28854172,Occasional: new or light,occasional,Unknown,4,157,42.57,
+28854175,"Occasional: one-time, recent",occasional,Unknown,1,176,2.92,
+28854184,Loyal regulars,core,Woman,45,18,797.32,1.0
+28854186,Home & personal care,core,Unknown,5,267,63.58,2.0
+28854189,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,311,30.63,
+28854192,Alcohol buyers,core,Unknown,13,5,93.99,5.0
+28854196,Drifting away,core,Family,71,282,768.49,4.0
+28854197,Home & personal care,core,Unknown,24,5,173.57,2.0
+28854199,Fresh-market shoppers,core,Unknown,7,214,74.79,0.0
+28854201,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,248,108.26,
+28854202,Drifting away,core,Family,10,107,304.75,4.0
+28854204,Drifting away,core,Unknown,20,236,165.93,4.0
+28854206,Fresh-market shoppers,core,Woman,15,239,90.48,0.0
+28854207,Loyal regulars,core,Family,65,25,1501.72,1.0
+28854208,Snack & treat shoppers,core,Unknown,10,6,75.25,3.0
+28854209,Occasional: lapsed (no visit in 6+ months),occasional,Family,3,268,57.150000000000006,
+28854210,Snack & treat shoppers,core,Unknown,10,265,38.5,3.0
+28854212,Drifting away,core,Family,54,290,538.4300000000001,4.0
+28854213,Drifting away,core,Unknown,118,195,1403.66,4.0
+28854214,Loyal regulars,core,Family,59,85,1755.29,1.0
+28854219,Home & personal care,core,Woman,5,188,63.31,2.0
+28854222,Snack & treat shoppers,core,Family,7,163,94.25,3.0
+28854224,Occasional: new or light,occasional,Unknown,2,59,11.14,
+28854225,"Occasional: one-time, recent",occasional,Unknown,1,44,7.8,
+28854226,Occasional: lapsed (no visit in 6+ months),occasional,Elder,2,245,31.46,
+28854231,Home & personal care,core,Unknown,8,97,83.62,2.0
+28854232,Snack & treat shoppers,core,Unknown,8,9,74.27,3.0
+28854234,Occasional: lapsed (no visit in 6+ months),occasional,Family,3,200,27.71,
+28854235,Drifting away,core,Unknown,129,163,1387.81,4.0
+28854237,Fresh-market shoppers,core,Family,10,195,139.52,0.0
+28854238,Occasional: new or light,occasional,Woman,4,137,76.15,
+28854239,Home & personal care,core,Unknown,28,8,223.13,2.0
+28854240,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,355,11.37,
+28854241,Drifting away,core,Unknown,6,313,74.57,4.0
+28854242,Drifting away,core,Unknown,5,296,34.25,4.0
+28854243,Occasional: new or light,occasional,Unknown,3,180,83.53999999999999,
+28854246,Occasional: new or light,occasional,Unknown,3,171,48.48,
+28854248,Occasional: new or light,occasional,Unknown,4,150,40.42,
+28854249,Drifting away,core,Family,28,194,531.14,4.0
+28854250,Home & personal care,core,Family,22,55,267.58,2.0
+28854252,Fresh-market shoppers,core,Family,56,3,333.18,0.0
+28854253,"Occasional: one-time, recent",occasional,Unknown,1,149,8.71,
+28854254,Fresh-market shoppers,core,Family,13,144,167.03,0.0
+28854257,Occasional: new or light,occasional,Unknown,2,26,19.41,
+28854259,Loyal regulars,core,Family,48,27,455.98,1.0
+28854262,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,289,2.72,
+28854264,Snack & treat shoppers,core,Family,21,29,257.6,3.0
+28854266,Drifting away,core,Family,23,295,328.06,4.0
+28854268,Loyal regulars,core,Family,31,66,361.81,1.0
+28854269,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,342,1.32,
+28854270,Loyal regulars,core,Unknown,47,2,429.07,1.0
+28854272,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,303,10.47,
+28854274,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,199,2.39,
+28857910,"Occasional: one-time, recent",occasional,Unknown,1,114,14.58,
+28898918,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,349,7.67,
+28900343,Home & personal care,core,Unknown,7,100,35.91,2.0
+28902430,Home & personal care,core,Unknown,12,20,93.58,2.0
+28902452,Fresh-market shoppers,core,Unknown,8,23,74.43,0.0
+28908736,"Occasional: one-time, recent",occasional,Unknown,1,150,16.96,
+28909026,Fresh-market shoppers,core,Unknown,40,8,256.62,0.0
+28909029,Snack & treat shoppers,core,Unknown,11,29,17.8,3.0
+28909030,Loyal regulars,core,Unknown,22,72,331.34000000000003,1.0
+28909032,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,228,32.45,
+28909034,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,235,18.1,
+28909036,Loyal regulars,core,Unknown,32,2,325.91,1.0
+28909039,Fresh-market shoppers,core,Unknown,18,120,126.07,0.0
+28909040,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,325,7.39,
+28909041,Occasional: new or light,occasional,Unknown,3,165,38.89,
+28909042,Loyal regulars,core,Family,36,4,724.41,1.0
+28909044,Loyal regulars,core,Family,32,10,532.66,1.0
+28909045,Snack & treat shoppers,core,Family,19,11,121.88,3.0
+28909047,Fresh-market shoppers,core,Unknown,10,81,222.17,0.0
+28909048,Loyal regulars,core,Family,94,5,2117.39,1.0
+28909051,Home & personal care,core,Unknown,28,184,767.11,2.0
+28909052,Fresh-market shoppers,core,Unknown,6,115,118.63,0.0
+28909053,Fresh-market shoppers,core,Unknown,19,6,130.38,0.0
+28909054,Occasional: new or light,occasional,Unknown,3,20,38.330000000000005,
+28909057,Drifting away,core,Family,7,278,66.22,4.0
+28909059,Snack & treat shoppers,core,Family,6,95,90.17,3.0
+28909063,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,316,84.96000000000001,
+28909064,Home & personal care,core,Family,8,5,151.01,2.0
+28909066,Home & personal care,core,Unknown,5,199,99.66,2.0
+28909068,Fresh-market shoppers,core,Unknown,10,20,56.7,0.0
+28909069,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,191,18.13,
+28909072,Fresh-market shoppers,core,Unknown,7,260,71.0,0.0
+28909074,Fresh-market shoppers,core,Family,7,68,79.97,0.0
+28909075,Home & personal care,core,Unknown,23,36,518.73,2.0
+28909077,Drifting away,core,Family,29,274,222.26,4.0
+28909078,"Occasional: one-time, recent",occasional,Unknown,1,34,4.69,
+28909081,Loyal regulars,core,Unknown,41,1,575.67,1.0
+28909082,Occasional: new or light,occasional,Unknown,2,130,15.34,
+28909083,Home & personal care,core,Woman,25,4,427.31,2.0
+28909085,Drifting away,core,Unknown,16,274,115.36,4.0
+28909086,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,323,20.7,
+28909087,Loyal regulars,core,Unknown,25,47,364.08,1.0
+28909089,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,337,21.81,
+28909091,Fresh-market shoppers,core,Unknown,15,71,174.48000000000002,0.0
+28909092,Snack & treat shoppers,core,Unknown,8,12,36.27,3.0
+28909093,Alcohol buyers,core,Unknown,20,296,150.77,5.0
+28909095,Home & personal care,core,Elder,6,122,49.7,2.0
+28909097,Drifting away,core,Unknown,8,253,113.67,4.0
+28909100,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,205,26.77,
+28909103,Occasional: new or light,occasional,Unknown,2,149,21.61,
+28909104,Occasional: new or light,occasional,Unknown,4,69,11.38,
+28909105,Fresh-market shoppers,core,Unknown,13,9,99.23,0.0
+28909106,"Occasional: one-time, recent",occasional,Unknown,1,44,3.27,
+28909107,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,362,0.66,
+28909111,Loyal regulars,core,Unknown,33,12,459.05,1.0
+28909112,Fresh-market shoppers,core,Unknown,6,10,146.25,0.0
+28909113,Drifting away,core,Family,67,151,635.01,4.0
+28909115,Occasional: new or light,occasional,Family,2,50,61.47,
+28909116,Loyal regulars,core,Family,42,114,1361.14,1.0
+28909117,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,239,20.69,
+28909121,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,359,3.93,
+28909122,Fresh-market shoppers,core,Unknown,17,45,390.83,0.0
+28909123,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,332,23.74,
+28909124,Drifting away,core,Family,95,159,1222.85,4.0
+28909127,Snack & treat shoppers,core,Unknown,5,200,40.92,3.0
+28909130,Snack & treat shoppers,core,Family,15,155,228.66,3.0
+28909131,"Occasional: one-time, recent",occasional,Elder,1,159,2.79,
+28909134,Fresh-market shoppers,core,Family,24,151,221.43,0.0
+28909135,Fresh-market shoppers,core,Family,9,177,97.74,0.0
+28909136,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,283,19.96,
+28909140,Loyal regulars,core,Woman,51,27,300.33,1.0
+28909144,Snack & treat shoppers,core,Unknown,13,87,94.47,3.0
+28909146,Fresh-market shoppers,core,Unknown,22,18,287.94,0.0
+28909147,Drifting away,core,Unknown,51,283,270.94,4.0
+28909148,Alcohol buyers,core,Unknown,18,25,256.98,5.0
+28909151,Home & personal care,core,Family,12,11,99.49,2.0
+28909153,Drifting away,core,Unknown,29,205,270.59000000000003,4.0
+28909156,Loyal regulars,core,Unknown,70,59,507.87,1.0
+28909158,Loyal regulars,core,Unknown,46,3,833.44,1.0
+28909160,Loyal regulars,core,Family,33,5,419.73,1.0
+28909161,Loyal regulars,core,Woman,46,2,563.41,1.0
+28909162,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,325,26.16,
+28909163,Snack & treat shoppers,core,Family,41,2,379.29,3.0
+28909165,Occasional: new or light,occasional,Unknown,2,167,12.43,
+28909166,Drifting away,core,Unknown,10,120,92.39,4.0
+28909167,Loyal regulars,core,Unknown,31,67,150.11,1.0
+28909168,Snack & treat shoppers,core,Family,21,5,173.5,3.0
+28909169,Drifting away,core,Unknown,26,204,254.15,4.0
+28909170,Fresh-market shoppers,core,Family,12,12,85.64,0.0
+28909172,"Occasional: one-time, recent",occasional,Unknown,1,172,0.89,
+28909177,Snack & treat shoppers,core,Unknown,15,52,62.43,3.0
+28909179,Drifting away,core,Family,35,199,317.3,4.0
+28909180,Drifting away,core,Unknown,17,255,103.52,4.0
+28909181,Home & personal care,core,Woman,11,143,255.86,2.0
+28909182,Fresh-market shoppers,core,Unknown,18,82,83.58,0.0
+28909185,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,260,9.59,
+28909187,Drifting away,core,Family,28,195,562.14,4.0
+28909188,Fresh-market shoppers,core,Unknown,10,46,133.25,0.0
+28909189,Home & personal care,core,Family,23,15,236.65,2.0
+28909191,Loyal regulars,core,Family,86,8,888.87,1.0
+28909192,Snack & treat shoppers,core,Elder,27,90,158.7,3.0
+28909193,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,197,81.59,
+28909195,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,254,22.07,
+28909196,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,300,4.21,
+28909198,Home & personal care,core,Woman,10,85,130.76,2.0
+28909201,Drifting away,core,Family,5,305,65.84,4.0
+28909203,Fresh-market shoppers,core,Family,16,86,344.09,0.0
+28909206,Alcohol buyers,core,Family,7,3,82.56,5.0
+28909209,Drifting away,core,Unknown,71,131,554.53,4.0
+28909211,Drifting away,core,Family,131,192,1071.67,4.0
+28909215,Loyal regulars,core,Family,33,5,460.62,1.0
+28909218,Alcohol buyers,core,Family,7,25,93.06,5.0
+28909219,Home & personal care,core,Unknown,5,23,25.17,2.0
+28909222,Drifting away,core,Unknown,18,278,171.09,4.0
+28909223,Drifting away,core,Family,39,158,638.29,4.0
+28909224,Fresh-market shoppers,core,Unknown,16,13,109.01,0.0
+28909226,Loyal regulars,core,Unknown,33,4,450.45,1.0
+28909227,Occasional: new or light,occasional,Unknown,2,170,18.18,
+28909229,Drifting away,core,Family,127,181,1566.04,4.0
+28909230,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,193,30.26,
+28909231,Fresh-market shoppers,core,Unknown,9,295,66.67999999999999,0.0
+28909232,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,251,21.15,
+28909233,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,200,7.96,
+28909237,Home & personal care,core,Unknown,12,173,62.25,2.0
+28909239,Occasional: new or light,occasional,Unknown,2,66,29.59,
+28909241,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,290,33.94,
+28909244,Fresh-market shoppers,core,Family,12,66,102.22,0.0
+28909246,Loyal regulars,core,Family,58,26,654.95,1.0
+28909247,Home & personal care,core,Unknown,8,179,77.75,2.0
+28909249,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,214,21.64,
+28909250,Fresh-market shoppers,core,Unknown,24,3,373.54,0.0
+28909252,"Occasional: one-time, recent",occasional,Unknown,1,52,8.57,
+28909254,Drifting away,core,Man,13,293,92.32,4.0
+28909255,Alcohol buyers,core,Unknown,6,155,91.67,5.0
+28909257,Home & personal care,core,Family,9,45,81.82,2.0
+28909258,Home & personal care,core,Family,25,10,218.37,2.0
+28909260,Fresh-market shoppers,core,Unknown,6,93,41.68,0.0
+28909261,Drifting away,core,Unknown,19,276,187.09,4.0
+28909262,Loyal regulars,core,Unknown,38,3,716.05,1.0
+28909263,Loyal regulars,core,Unknown,23,92,272.44,1.0
+28909264,Fresh-market shoppers,core,Unknown,8,141,88.07,0.0
+28909265,Occasional: new or light,occasional,Family,3,41,13.95,
+28909266,Snack & treat shoppers,core,Unknown,7,47,60.64,3.0
+28909269,Fresh-market shoppers,core,Unknown,9,79,97.33,0.0
+28909270,Home & personal care,core,Woman,10,36,157.91,2.0
+28909271,Fresh-market shoppers,core,Unknown,8,76,136.16,0.0
+28909272,Drifting away,core,Unknown,26,222,132.25,4.0
+28909274,Occasional: new or light,occasional,Family,4,94,60.75,
+28909489,Loyal regulars,core,Elder,53,2,976.37,1.0
+28910781,"Occasional: one-time, recent",occasional,Unknown,1,50,14.65,
+28910783,"Occasional: one-time, recent",occasional,Unknown,1,180,2.83,
+28910868,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,209,11.73,
+28910908,Occasional: new or light,occasional,Unknown,3,24,64.91,
+28910911,"Occasional: one-time, recent",occasional,Unknown,1,164,4.27,
+28910921,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,232,21.32,
+28911000,Fresh-market shoppers,core,Family,15,30,178.8,0.0
+28913088,Snack & treat shoppers,core,Unknown,10,3,52.98,3.0
+28913784,"Occasional: one-time, recent",occasional,Unknown,1,39,6.6,
+28914478,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,251,0.01,
+28914539,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,319,2.1,
+28915111,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,351,18.9,
+28917654,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,285,12.22,
+28917761,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,218,35.47,
+28918149,Alcohol buyers,core,Unknown,7,34,108.09,5.0
+28918269,Occasional: new or light,occasional,Unknown,3,159,128.57,
+28918627,"Occasional: one-time, recent",occasional,Unknown,1,75,6.49,
+28921525,"Occasional: one-time, recent",occasional,Unknown,1,60,5.09,
+28921752,Occasional: new or light,occasional,Family,2,26,12.15,
+28925876,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,355,4.55,
+28925993,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,340,22.36,
+28931420,Occasional: new or light,occasional,Unknown,2,3,4.17,
+28934777,"Occasional: one-time, recent",occasional,Unknown,1,75,5.47,
+28937275,Fresh-market shoppers,core,Family,7,50,49.02,0.0
+28937769,Occasional: new or light,occasional,Unknown,2,137,0.19,
+28939486,Occasional: new or light,occasional,Family,4,134,85.2,
+28946433,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,328,8.64,
+28951662,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,275,27.93,
+28951736,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,262,1.99,
+28952350,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,340,3.97,
+28952371,Occasional: new or light,occasional,Elder,4,50,65.17,
+28952404,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,232,59.27,
+28952608,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,192,19.58,
+28955963,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,334,36.15,
+28961042,Fresh-market shoppers,core,Elder,14,205,112.51,0.0
+28968863,"Occasional: one-time, recent",occasional,Unknown,1,20,2.8,
+28971207,Snack & treat shoppers,core,Family,12,46,130.09,3.0
+28971455,Snack & treat shoppers,core,Woman,8,132,65.21,3.0
+28974337,Loyal regulars,core,Family,48,12,270.39,1.0
+28974343,Occasional: new or light,occasional,Unknown,3,62,25.53,
+28974772,Occasional: new or light,occasional,Unknown,2,52,11.47,
+28977869,"Occasional: one-time, recent",occasional,Unknown,1,130,6.45,
+28982167,Fresh-market shoppers,core,Family,17,36,183.72,0.0
+28982731,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,352,18.49,
+28984868,Fresh-market shoppers,core,Family,14,20,182.06,0.0
+28989988,Occasional: new or light,occasional,Unknown,3,62,62.27,
+28990041,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,323,30.450000000000003,
+28990997,Snack & treat shoppers,core,Woman,7,82,63.19,3.0
+28991119,"Occasional: one-time, recent",occasional,Unknown,1,13,13.41,
+28991992,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,321,24.450000000000003,
+28996178,Drifting away,core,Family,7,303,72.84,4.0
+28997219,"Occasional: one-time, recent",occasional,Unknown,1,115,5.02,
+28997221,"Occasional: one-time, recent",occasional,Unknown,1,107,4.65,
+28997293,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,264,50.290000000000006,
+28997520,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,247,8.33,
+29002538,"Occasional: one-time, recent",occasional,Unknown,1,36,8.59,
+29002807,Home & personal care,core,Unknown,6,5,53.94,2.0
+29008600,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,352,18.99,
+29008702,"Occasional: one-time, recent",occasional,Unknown,1,54,11.03,
+29011589,"Occasional: one-time, recent",occasional,Unknown,1,166,9.25,
+29019466,Loyal regulars,core,Unknown,31,4,357.43,1.0
+29019667,Loyal regulars,core,Family,21,3,278.69,1.0
+29020258,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,352,6.34,
+29020857,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,344,17.03,
+29023331,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,342,11.33,
+29024848,"Occasional: one-time, recent",occasional,Unknown,1,50,8.6,
+29028166,Occasional: new or light,occasional,Unknown,2,50,36.39,
+29031748,"Occasional: one-time, recent",occasional,Unknown,1,143,5.92,
+29038042,Occasional: new or light,occasional,Unknown,3,135,20.88,
+29038410,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,200,14.58,
+29040079,"Occasional: one-time, recent",occasional,Unknown,1,78,21.92,
+29041776,"Occasional: one-time, recent",occasional,Unknown,1,23,4.85,
+29042057,Occasional: new or light,occasional,Unknown,3,118,4.49,
+29042232,Snack & treat shoppers,core,Man,18,45,129.21,3.0
+29049893,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,330,4.58,
+29050423,"Occasional: one-time, recent",occasional,Family,1,166,9.68,
+29050500,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,347,5.07,
+29056394,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,256,109.42,
+29060505,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,229,3.88,
+29062943,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,319,16.02,
+29066528,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,313,3.64,
+29066997,Snack & treat shoppers,core,Family,18,44,159.1,3.0
+29069088,Home & personal care,core,Unknown,29,3,389.0,2.0
+29070252,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,290,22.39,
+29071714,"Occasional: one-time, recent",occasional,Family,1,136,19.76,
+29080533,Snack & treat shoppers,core,Family,5,62,25.880000000000003,3.0
+29081327,Home & personal care,core,Family,28,6,212.14,2.0
+29081328,Snack & treat shoppers,core,Unknown,5,138,49.16,3.0
+29081329,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,227,56.69,
+29081330,Loyal regulars,core,Family,37,107,660.71,1.0
+29081331,Occasional: lapsed (no visit in 6+ months),occasional,Family,4,183,35.05,
+29081332,Loyal regulars,core,Woman,32,12,408.95,1.0
+29081333,Home & personal care,core,Man,18,23,179.38,2.0
+29081335,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,332,40.95,
+29081336,Drifting away,core,Family,5,302,118.06,4.0
+29081337,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,216,2.8,
+29081338,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,328,39.68,
+29081339,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,327,28.21,
+29081340,Drifting away,core,Family,10,293,92.83,4.0
+29081341,Drifting away,core,Elder,9,286,51.91,4.0
+29081343,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,252,12.81,
+29081344,Loyal regulars,core,Family,55,9,618.53,1.0
+29081345,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,311,26.78,
+29081346,Home & personal care,core,Family,38,136,316.17,2.0
+29081347,Home & personal care,core,Couple,13,41,371.78,2.0
+29081349,Fresh-market shoppers,core,Unknown,18,10,231.69,0.0
+29081350,Loyal regulars,core,Family,49,6,742.17,1.0
+29081351,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,312,22.09,
+29081352,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,292,10.56,
+29081353,Home & personal care,core,Unknown,17,37,298.02,2.0
+29081354,Occasional: lapsed (no visit in 6+ months),occasional,Family,3,191,34.22,
+29081355,Snack & treat shoppers,core,Unknown,7,5,48.82,3.0
+29081356,Occasional: new or light,occasional,Family,4,179,80.41,
+29081357,Loyal regulars,core,Unknown,53,3,258.95,1.0
+29081367,Fresh-market shoppers,core,Unknown,26,101,234.18,0.0
+29081370,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,306,1.5,
+29081371,Snack & treat shoppers,core,Family,15,37,107.84,3.0
+29081372,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,317,16.89,
+29081373,"Occasional: one-time, recent",occasional,Unknown,1,6,63.99,
+29081374,Loyal regulars,core,Family,35,3,384.37,1.0
+29081375,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,341,5.56,
+29081376,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,337,34.49,
+29081426,Loyal regulars,core,Family,31,10,779.37,1.0
+29081429,Fresh-market shoppers,core,Unknown,6,39,89.75,0.0
+29081430,Loyal regulars,core,Family,15,51,500.12,1.0
+29081431,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,288,50.17,
+29081432,Loyal regulars,core,Unknown,55,9,1097.33,1.0
+29081433,Home & personal care,core,Family,32,68,549.94,2.0
+29081434,"Occasional: one-time, recent",occasional,Unknown,1,93,5.57,
+29081435,Loyal regulars,core,Family,105,3,1129.01,1.0
+29081436,Fresh-market shoppers,core,Unknown,27,55,186.23,0.0
+29081439,Drifting away,core,Elder,20,145,364.13,4.0
+29081442,Loyal regulars,core,Family,28,58,1098.5,1.0
+29081443,Snack & treat shoppers,core,Family,11,167,214.86,3.0
+29081444,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,338,35.66,
+29081445,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,344,12.0,
+29081446,Loyal regulars,core,Family,53,5,528.17,1.0
+29081447,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,317,46.29,
+29081448,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,311,35.34,
+29081449,Loyal regulars,core,Family,40,5,457.39,1.0
+29081451,Home & personal care,core,Unknown,11,43,81.36,2.0
+29081452,Snack & treat shoppers,core,Woman,15,130,134.7,3.0
+29081453,Loyal regulars,core,Woman,34,20,734.4399999999999,1.0
+29081454,Home & personal care,core,Family,9,145,164.98,2.0
+29081455,Loyal regulars,core,Unknown,32,5,809.25,1.0
+29081456,Snack & treat shoppers,core,Man,60,207,415.89,3.0
+29081457,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,283,5.08,
+29081458,Occasional: new or light,occasional,Unknown,2,4,13.72,
+29081460,Occasional: new or light,occasional,Family,3,163,22.49,
+29081461,Loyal regulars,core,Family,89,2,1788.51,1.0
+29081464,Alcohol buyers,core,Family,28,11,282.68,5.0
+29081465,Loyal regulars,core,Unknown,37,6,246.83,1.0
+29081468,Drifting away,core,Woman,11,316,120.58,4.0
+29081469,Drifting away,core,Unknown,9,255,230.82,4.0
+29081471,Occasional: lapsed (no visit in 6+ months),occasional,Elder,1,302,21.68,
+29081472,Occasional: new or light,occasional,Family,4,146,20.24,
+29081474,Drifting away,core,Family,10,290,147.69,4.0
+29081475,Occasional: new or light,occasional,Unknown,3,54,48.94,
+29081476,Loyal regulars,core,Family,188,2,1631.0,1.0
+29081478,"Occasional: one-time, recent",occasional,Unknown,1,135,15.31,
+29081479,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,323,53.870000000000005,
+29081481,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,254,12.16,
+29081482,Home & personal care,core,Family,68,1,469.17,2.0
+29081483,Home & personal care,core,Family,13,171,257.85,2.0
+29081484,Fresh-market shoppers,core,Unknown,12,6,112.3,0.0
+29081486,Snack & treat shoppers,core,Unknown,14,289,139.98,3.0
+29081487,Loyal regulars,core,Family,48,12,1247.39,1.0
+29081489,Drifting away,core,Family,29,299,158.14,4.0
+29081490,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,335,81.96000000000001,
+29081491,Loyal regulars,core,Unknown,28,38,261.67,1.0
+29081492,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,342,25.130000000000003,
+29081493,Home & personal care,core,Family,17,41,306.07,2.0
+29081494,Loyal regulars,core,Elder,27,8,294.36,1.0
+29081495,Loyal regulars,core,Unknown,34,6,533.44,1.0
+29081496,Occasional: new or light,occasional,Unknown,4,59,55.32,
+29081497,Loyal regulars,core,Unknown,42,4,497.63,1.0
+29081498,Fresh-market shoppers,core,Unknown,13,80,114.84,0.0
+29081499,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,353,11.42,
+29081500,Occasional: new or light,occasional,Unknown,2,102,9.830000000000002,
+29081501,Occasional: lapsed (no visit in 6+ months),occasional,Family,4,282,108.16,
+29081503,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,351,14.29,
+29081505,Fresh-market shoppers,core,Unknown,5,53,76.52,0.0
+29081506,Loyal regulars,core,Unknown,188,5,1621.96,1.0
+29081507,Loyal regulars,core,Family,31,6,609.45,1.0
+29081508,Home & personal care,core,Family,19,2,198.88,2.0
+29081509,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,348,12.11,
+29081510,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,342,34.8,
+29081511,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,346,22.06,
+29081512,Snack & treat shoppers,core,Unknown,14,110,139.86,3.0
+29081513,Snack & treat shoppers,core,Family,21,22,140.3,3.0
+29081516,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,352,6.67,
+29081517,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,281,17.48,
+29081518,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,353,3.89,
+29081519,Fresh-market shoppers,core,Family,6,151,110.01,0.0
+29081520,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,296,66.92,
+29081521,Loyal regulars,core,Unknown,18,62,181.09,1.0
+29081522,Drifting away,core,Unknown,44,207,465.28,4.0
+29081523,Loyal regulars,core,Family,46,5,544.69,1.0
+29081524,Home & personal care,core,Unknown,7,267,152.84,2.0
+29081676,Occasional: new or light,occasional,Unknown,2,55,20.65,
+29087417,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,363,18.38,
+29088548,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,323,12.63,
+29090197,Occasional: new or light,occasional,Unknown,2,9,23.0,
+29092186,Fresh-market shoppers,core,Unknown,9,73,64.09,0.0
+29092237,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,220,4.23,
+29092477,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,260,4.88,
+29098158,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,344,11.48,
+29101692,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,330,39.23,
+29104520,Fresh-market shoppers,core,Unknown,6,191,32.59,0.0
+29105044,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,263,4.38,
+29111486,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,183,15.2,
+29111825,"Occasional: one-time, recent",occasional,Unknown,1,68,5.1,
+29111940,Snack & treat shoppers,core,Family,13,4,56.440000000000005,3.0
+29112587,Home & personal care,core,Woman,8,8,72.65,2.0
+29112682,Fresh-market shoppers,core,Family,18,51,162.72,0.0
+29206807,"Occasional: one-time, recent",occasional,Unknown,1,52,10.76,
+29214425,Home & personal care,core,Family,11,11,70.12,2.0
+29214460,Home & personal care,core,Unknown,7,16,46.48,2.0
+29214461,Fresh-market shoppers,core,Family,5,47,25.76,0.0
+29214666,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,3,232,90.82,
+29214694,Fresh-market shoppers,core,Unknown,8,65,38.24,0.0
+29218108,"Occasional: one-time, recent",occasional,Unknown,1,135,6.65,
+29218137,Fresh-market shoppers,core,Family,5,104,29.26,0.0
+29218254,Occasional: new or light,occasional,Unknown,3,110,31.93,
+29218285,"Occasional: one-time, recent",occasional,Unknown,1,81,12.05,
+29218354,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,207,1.99,
+29218397,"Occasional: one-time, recent",occasional,Unknown,1,124,6.63,
+29218567,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,290,5.199999999999999,
+29218852,Alcohol buyers,core,Unknown,9,139,124.43,5.0
+29218897,"Occasional: one-time, recent",occasional,Unknown,1,129,6.47,
+29219794,"Occasional: one-time, recent",occasional,Unknown,1,142,1.99,
+29219841,"Occasional: one-time, recent",occasional,Family,1,115,6.92,
+29222109,"Occasional: one-time, recent",occasional,Unknown,1,178,10.37,
+29226943,Occasional: new or light,occasional,Unknown,3,34,56.27,
+29227503,Loyal regulars,core,Man,36,3,141.57,1.0
+29228306,Occasional: new or light,occasional,Family,3,76,29.450000000000003,
+29237389,Fresh-market shoppers,core,Unknown,8,6,148.01,0.0
+29243780,"Occasional: one-time, recent",occasional,Unknown,1,37,19.55,
+29243826,"Occasional: one-time, recent",occasional,Unknown,1,83,7.859999999999999,
+29243864,Occasional: new or light,occasional,Unknown,4,5,30.31,
+29243921,"Occasional: one-time, recent",occasional,Unknown,1,159,4.41,
+29244123,"Occasional: one-time, recent",occasional,Unknown,1,162,16.990000000000002,
+29244231,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,257,23.13,
+29244306,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,278,3.99,
+29244317,Home & personal care,core,Elder,37,5,250.28,2.0
+29244366,Drifting away,core,Family,55,74,522.87,4.0
+29244499,Fresh-market shoppers,core,Family,6,178,130.69,0.0
+29244619,"Occasional: one-time, recent",occasional,Unknown,1,67,4.41,
+29244697,Loyal regulars,core,Unknown,43,88,624.29,1.0
+29244774,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,276,4.57,
+29244775,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,276,9.91,
+29248425,"Occasional: one-time, recent",occasional,Unknown,1,176,5.9,
+29248539,"Occasional: one-time, recent",occasional,Unknown,1,61,8.0,
+29257584,Occasional: new or light,occasional,Unknown,3,176,16.950000000000003,
+29259001,Alcohol buyers,core,Unknown,6,78,54.05,5.0
+29259075,Home & personal care,core,Elder,11,132,125.55,2.0
+29259251,"Occasional: one-time, recent",occasional,Unknown,1,36,25.67,
+29259631,"Occasional: one-time, recent",occasional,Unknown,1,22,1.64,
+29259672,Occasional: new or light,occasional,Unknown,2,86,41.64,
+29279186,Snack & treat shoppers,core,Unknown,13,59,2.76,3.0
+29285849,Snack & treat shoppers,core,Unknown,5,158,41.96,3.0
+29286984,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,198,8.1,
+29290786,Snack & treat shoppers,core,Family,39,2,389.05,3.0
+29290873,Loyal regulars,core,Unknown,25,25,339.21,1.0
+29290947,Occasional: new or light,occasional,Family,2,117,19.66,
+29291637,Occasional: new or light,occasional,Unknown,2,118,20.51,
+29292416,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,255,5.02,
+29293283,"Occasional: one-time, recent",occasional,Unknown,1,136,10.810000000000002,
+29293430,Occasional: new or light,occasional,Unknown,2,57,17.240000000000002,
+29293999,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,209,8.9,
+29294072,Fresh-market shoppers,core,Family,5,37,42.14,0.0
+29300373,"Occasional: one-time, recent",occasional,Unknown,1,62,2.17,
+29300553,"Occasional: one-time, recent",occasional,Unknown,1,48,4.26,
+29302245,Occasional: new or light,occasional,Family,3,31,12.27,
+29303932,"Occasional: one-time, recent",occasional,Unknown,1,67,1.9,
+29306747,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,260,3.41,
+29307300,"Occasional: one-time, recent",occasional,Unknown,1,31,2.38,
+29307456,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,289,1.98,
+29307508,"Occasional: one-time, recent",occasional,Unknown,1,55,9.45,
+29307601,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,202,1.19,
+29312874,Fresh-market shoppers,core,Family,16,25,148.47,0.0
+29313408,"Occasional: one-time, recent",occasional,Unknown,1,58,27.89,
+29320379,Snack & treat shoppers,core,Unknown,9,45,54.46,3.0
+29320619,Occasional: new or light,occasional,Unknown,2,68,9.76,
+29321656,Snack & treat shoppers,core,Family,10,16,197.45,3.0
+29321706,Occasional: new or light,occasional,Unknown,2,155,6.94,
+29321709,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,244,2.6100000000000003,
+29323253,"Occasional: one-time, recent",occasional,Unknown,1,59,5.18,
+29323414,Loyal regulars,core,Family,24,25,245.02,1.0
+29324756,"Occasional: one-time, recent",occasional,Unknown,1,99,1.05,
+29326267,"Occasional: one-time, recent",occasional,Unknown,1,139,15.23,
+29326842,Occasional: new or light,occasional,Unknown,2,144,21.69,
+29331123,"Occasional: one-time, recent",occasional,Unknown,1,75,3.1,
+29331270,Fresh-market shoppers,core,Unknown,5,99,37.93,0.0
+29335777,Snack & treat shoppers,core,Unknown,5,114,88.28,3.0
+29337707,Fresh-market shoppers,core,Unknown,7,4,97.22,0.0
+29337708,"Occasional: one-time, recent",occasional,Unknown,1,44,19.0,
+29337709,"Occasional: one-time, recent",occasional,Unknown,1,44,18.88,
+29337710,Fresh-market shoppers,core,Unknown,10,5,61.64,0.0
+29337711,Drifting away,core,Elder,15,6,153.6,4.0
+29337712,Home & personal care,core,Unknown,11,5,131.02,2.0
+29337713,Occasional: new or light,occasional,Unknown,3,2,7.17,
+29337714,Drifting away,core,Family,17,10,148.06,4.0
+29337715,"Occasional: one-time, recent",occasional,Unknown,1,30,17.73,
+29337716,Occasional: new or light,occasional,Unknown,2,19,25.23,
+29337718,"Occasional: one-time, recent",occasional,Unknown,1,27,8.93,
+29337719,Home & personal care,core,Unknown,8,9,112.64,2.0
+29337721,"Occasional: one-time, recent",occasional,Unknown,1,18,4.32,
+29337723,"Occasional: one-time, recent",occasional,Unknown,1,6,23.880000000000003,
+29337724,"Occasional: one-time, recent",occasional,Unknown,1,5,5.47,
+29337725,"Occasional: one-time, recent",occasional,Unknown,1,4,4.3100000000000005,
+29337726,"Occasional: one-time, recent",occasional,Unknown,1,4,11.98,
+29337727,"Occasional: one-time, recent",occasional,Elder,1,4,26.54,
+29337728,"Occasional: one-time, recent",occasional,Unknown,1,4,2.6,
+29337729,"Occasional: one-time, recent",occasional,Unknown,1,4,23.2,
+29337731,"Occasional: one-time, recent",occasional,Unknown,1,3,16.3,
+29337732,"Occasional: one-time, recent",occasional,Unknown,1,4,42.05,
+29337769,"Occasional: one-time, recent",occasional,Unknown,1,53,3.5900000000000003,
+29337770,"Occasional: one-time, recent",occasional,Unknown,1,48,7.44,
+29337771,"Occasional: one-time, recent",occasional,Unknown,1,52,36.73,
+29337772,Occasional: new or light,occasional,Family,3,39,40.55,
+29337773,"Occasional: one-time, recent",occasional,Unknown,1,45,2.63,
+29337775,Fresh-market shoppers,core,Family,13,8,102.52,0.0
+29337976,Occasional: new or light,occasional,Family,4,13,81.97,
+29337977,Loyal regulars,core,Family,97,4,1192.73,1.0
+29337978,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,281,55.870000000000005,
+29337979,Loyal regulars,core,Unknown,88,6,713.85,1.0
+29337980,Loyal regulars,core,Woman,63,57,463.71,1.0
+29337981,Loyal regulars,core,Family,62,22,582.04,1.0
+29337982,Loyal regulars,core,Unknown,81,2,913.32,1.0
+29337983,Loyal regulars,core,Unknown,46,51,424.28,1.0
+29337984,Loyal regulars,core,Family,83,1,1797.58,1.0
+29337985,Loyal regulars,core,Family,45,2,1315.07,1.0
+29337986,Loyal regulars,core,Family,82,3,733.76,1.0
+29337987,Loyal regulars,core,Unknown,39,4,240.09,1.0
+29337988,Loyal regulars,core,Couple,133,2,861.75,1.0
+29337989,Loyal regulars,core,Unknown,39,3,398.75,1.0
+29337990,Loyal regulars,core,Family,57,6,1119.28,1.0
+29337991,Loyal regulars,core,Family,42,51,535.6,1.0
+29337992,Fresh-market shoppers,core,Elder,11,22,118.43,0.0
+29337993,Loyal regulars,core,Family,118,3,1086.67,1.0
+29337994,Loyal regulars,core,Unknown,198,3,1825.12,1.0
+29337995,Loyal regulars,core,Family,241,1,2445.17,1.0
+29337996,Loyal regulars,core,Unknown,39,2,714.26,1.0
+29337997,Fresh-market shoppers,core,Family,24,22,227.22,0.0
+29337998,Loyal regulars,core,Family,48,19,586.28,1.0
+29337999,Home & personal care,core,Unknown,7,104,53.22,2.0
+29338000,Snack & treat shoppers,core,Family,44,8,298.36,3.0
+29338001,Loyal regulars,core,Family,67,2,1168.16,1.0
+29338002,Loyal regulars,core,Family,150,3,934.71,1.0
+29338003,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,290,22.14,
+29338004,Loyal regulars,core,Unknown,38,3,574.4,1.0
+29338005,Home & personal care,core,Elder,20,36,755.42,2.0
+29338006,Loyal regulars,core,Unknown,97,31,1130.45,1.0
+29338007,Loyal regulars,core,Unknown,41,13,449.31,1.0
+29338008,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,276,23.3,
+29338009,Snack & treat shoppers,core,Unknown,12,4,148.76,3.0
+29338010,Loyal regulars,core,Family,43,33,629.47,1.0
+29338011,Loyal regulars,core,Elder,63,46,749.48,1.0
+29338012,Snack & treat shoppers,core,Unknown,7,207,36.620000000000005,3.0
+29338013,Loyal regulars,core,Family,25,33,417.82,1.0
+29338014,Loyal regulars,core,Unknown,88,2,1096.03,1.0
+29338015,Loyal regulars,core,Family,30,6,360.04,1.0
+29338016,Loyal regulars,core,Woman,66,2,888.19,1.0
+29338017,Loyal regulars,core,Man,192,1,2086.6,1.0
+29338018,Loyal regulars,core,Family,51,2,339.35,1.0
+29338020,Loyal regulars,core,Elder,28,89,453.25,1.0
+29338021,Loyal regulars,core,Couple,43,1,431.92,1.0
+29338022,Loyal regulars,core,Family,146,12,1293.41,1.0
+29338023,Loyal regulars,core,Unknown,98,6,636.45,1.0
+29338024,Loyal regulars,core,Family,62,5,1152.75,1.0
+29338025,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,290,6.5,
+29338026,Loyal regulars,core,Unknown,126,4,768.79,1.0
+29338027,Loyal regulars,core,Unknown,28,82,338.13,1.0
+29338028,Loyal regulars,core,Unknown,97,9,1984.76,1.0
+29338029,Loyal regulars,core,Family,99,6,1270.77,1.0
+29338030,Loyal regulars,core,Family,84,9,758.51,1.0
+29338031,Alcohol buyers,core,Unknown,76,4,780.12,5.0
+29338032,Loyal regulars,core,Unknown,86,4,1830.57,1.0
+29338033,Occasional: new or light,occasional,Family,4,101,41.4,
+29338034,Loyal regulars,core,Family,50,19,813.62,1.0
+29338035,Loyal regulars,core,Family,95,3,2296.98,1.0
+29338036,Loyal regulars,core,Family,38,2,640.25,1.0
+29338037,Loyal regulars,core,Family,72,2,969.55,1.0
+29338038,Drifting away,core,Unknown,38,190,257.95,4.0
+29338039,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,286,30.97,
+29338040,Loyal regulars,core,Unknown,83,34,1102.86,1.0
+29338041,Alcohol buyers,core,Unknown,176,2,4378.57,5.0
+29338042,Home & personal care,core,Unknown,114,3,661.39,2.0
+29338043,Loyal regulars,core,Unknown,66,2,633.4300000000001,1.0
+29338044,Loyal regulars,core,Unknown,136,6,1096.09,1.0
+29338045,Loyal regulars,core,Unknown,82,4,899.68,1.0
+29338046,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,262,19.39,
+29338047,Fresh-market shoppers,core,Unknown,25,99,288.34,0.0
+29338048,Loyal regulars,core,Family,84,2,1042.54,1.0
+29338049,Alcohol buyers,core,Unknown,17,36,194.52,5.0
+29338050,Loyal regulars,core,Unknown,169,2,1989.59,1.0
+29338051,Loyal regulars,core,Unknown,76,5,1215.56,1.0
+29338052,Loyal regulars,core,Family,142,6,1055.84,1.0
+29338053,Loyal regulars,core,Family,45,3,870.85,1.0
+29338054,Fresh-market shoppers,core,Unknown,12,79,168.6,0.0
+29338055,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,276,16.85,
+29338056,Loyal regulars,core,Family,35,11,282.83,1.0
+29338057,Occasional: new or light,occasional,Unknown,3,135,20.01,
+29338058,Snack & treat shoppers,core,Family,7,113,108.86,3.0
+29338059,Drifting away,core,Family,49,96,538.21,4.0
+29338060,Loyal regulars,core,Family,33,13,495.27,1.0
+29338061,Loyal regulars,core,Family,101,5,1035.65,1.0
+29338062,Loyal regulars,core,Family,66,41,801.75,1.0
+29338063,Loyal regulars,core,Elder,61,1,623.17,1.0
+29338064,Loyal regulars,core,Unknown,221,2,2788.04,1.0
+29338065,Loyal regulars,core,Family,28,31,643.63,1.0
+29338066,Home & personal care,core,Family,17,33,252.25,2.0
+29338067,Home & personal care,core,Unknown,12,4,132.57999999999998,2.0
+29338068,Loyal regulars,core,Unknown,92,4,1127.62,1.0
+29338069,Home & personal care,core,Family,20,19,217.38,2.0
+29338070,Loyal regulars,core,Elder,59,27,1432.06,1.0
+29338071,Fresh-market shoppers,core,Unknown,7,53,84.83,0.0
+29338072,Loyal regulars,core,Woman,26,2,210.71,1.0
+29338073,Loyal regulars,core,Unknown,128,3,1783.3,1.0
+29338074,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,283,19.57,
+29338075,Snack & treat shoppers,core,Unknown,19,94,112.57,3.0
+29338076,Loyal regulars,core,Family,123,4,1120.7,1.0
+29338077,Fresh-market shoppers,core,Unknown,19,74,136.0,0.0
+29338078,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,279,12.5,
+29338079,Loyal regulars,core,Unknown,39,4,363.87,1.0
+29338080,Loyal regulars,core,Unknown,40,3,335.81,1.0
+29338081,Loyal regulars,core,Unknown,84,3,1155.77,1.0
+29338082,Home & personal care,core,Unknown,75,1,540.78,2.0
+29338083,Snack & treat shoppers,core,Family,11,69,74.13,3.0
+29338084,Loyal regulars,core,Elder,35,4,399.01,1.0
+29338085,Loyal regulars,core,Elder,61,3,691.49,1.0
+29338086,Loyal regulars,core,Family,60,8,1243.16,1.0
+29338087,Loyal regulars,core,Family,92,2,1800.99,1.0
+29338088,Loyal regulars,core,Unknown,63,4,552.96,1.0
+29338089,Occasional: lapsed (no visit in 6+ months),occasional,Family,4,255,103.38,
+29338091,Loyal regulars,core,Family,27,3,247.98,1.0
+29338092,Alcohol buyers,core,Unknown,11,54,68.48,5.0
+29338093,Loyal regulars,core,Unknown,36,32,809.2,1.0
+29338094,Drifting away,core,Family,35,106,418.04,4.0
+29338095,Snack & treat shoppers,core,Family,14,3,153.64,3.0
+29338096,Loyal regulars,core,Family,91,3,1421.15,1.0
+29338097,Home & personal care,core,Family,11,18,187.49,2.0
+29338098,Fresh-market shoppers,core,Unknown,18,65,231.81,0.0
+29338099,Home & personal care,core,Unknown,29,4,734.69,2.0
+29338100,Drifting away,core,Family,139,67,1785.54,4.0
+29338101,Loyal regulars,core,Family,51,6,449.82,1.0
+29338102,Drifting away,core,Elder,25,96,516.23,4.0
+29338103,Loyal regulars,core,Family,54,8,1363.71,1.0
+29338104,Fresh-market shoppers,core,Family,13,151,135.06,0.0
+29338105,Fresh-market shoppers,core,Unknown,11,83,235.71,0.0
+29338106,Loyal regulars,core,Family,54,3,587.94,1.0
+29338107,Loyal regulars,core,Unknown,86,2,763.47,1.0
+29338108,Loyal regulars,core,Family,48,11,783.36,1.0
+29338109,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,272,30.12,
+29338110,Loyal regulars,core,Unknown,27,2,315.32,1.0
+29338111,Snack & treat shoppers,core,Unknown,5,164,65.02000000000001,3.0
+29338112,Loyal regulars,core,Unknown,17,13,221.32,1.0
+29338113,Loyal regulars,core,Unknown,62,26,393.7,1.0
+29338114,Snack & treat shoppers,core,Family,5,150,67.53,3.0
+29338115,Fresh-market shoppers,core,Unknown,6,151,175.48,0.0
+29338116,Home & personal care,core,Family,65,3,555.21,2.0
+29338117,Loyal regulars,core,Family,132,3,2542.4700000000003,1.0
+29338118,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,267,11.17,
+29338119,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,268,2.06,
+29338120,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,267,31.9,
+29338121,Snack & treat shoppers,core,Unknown,29,47,176.34,3.0
+29338123,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,264,56.14,
+29338124,Fresh-market shoppers,core,Unknown,27,4,437.68,0.0
+29338125,Fresh-market shoppers,core,Unknown,5,46,23.56,0.0
+29338126,Snack & treat shoppers,core,Unknown,20,180,138.29,3.0
+29338127,Loyal regulars,core,Unknown,50,6,469.78,1.0
+29338128,Loyal regulars,core,Unknown,62,13,686.01,1.0
+29338129,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,251,27.21,
+29338130,Fresh-market shoppers,core,Unknown,28,8,177.56,0.0
+29338131,Loyal regulars,core,Unknown,62,1,473.66,1.0
+29338132,Home & personal care,core,Unknown,36,3,462.72,2.0
+29338133,Fresh-market shoppers,core,Unknown,21,12,334.71,0.0
+29338134,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,247,60.29,
+29338135,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,240,1.69,
+29338136,Loyal regulars,core,Family,92,3,866.55,1.0
+29338137,Loyal regulars,core,Elder,95,2,1445.08,1.0
+29338138,Loyal regulars,core,Unknown,36,29,1174.64,1.0
+29338139,Loyal regulars,core,Woman,83,4,518.44,1.0
+29338140,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,255,12.15,
+29338141,Loyal regulars,core,Elder,55,16,723.04,1.0
+29338142,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,253,15.03,
+29338143,Occasional: new or light,occasional,Unknown,4,173,56.2,
+29338144,Home & personal care,core,Unknown,5,108,80.66,2.0
+29338145,Occasional: new or light,occasional,Man,2,134,46.39,
+29338146,Loyal regulars,core,Unknown,27,3,268.66,1.0
+29338147,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,252,14.15,
+29338149,Home & personal care,core,Family,37,33,572.37,2.0
+29338151,Snack & treat shoppers,core,Unknown,57,36,495.87,3.0
+29338152,Fresh-market shoppers,core,Unknown,8,66,112.19,0.0
+29338154,Fresh-market shoppers,core,Unknown,33,5,154.29,0.0
+29338155,Snack & treat shoppers,core,Family,34,24,161.91,3.0
+29338156,Loyal regulars,core,Family,111,6,1212.52,1.0
+29338157,Occasional: lapsed (no visit in 6+ months),occasional,Family,2,193,66.18,
+29338158,Home & personal care,core,Unknown,7,80,184.87,2.0
+29338159,Loyal regulars,core,Family,63,22,1255.43,1.0
+29338160,Fresh-market shoppers,core,Unknown,8,146,115.07,0.0
+29338161,Loyal regulars,core,Unknown,50,2,496.47,1.0
+29338162,Loyal regulars,core,Couple,21,5,160.05,1.0
+29338163,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,200,7.19,
+29338164,Fresh-market shoppers,core,Unknown,5,64,192.91,0.0
+29338165,Occasional: new or light,occasional,Man,4,151,58.36,
+29338166,Loyal regulars,core,Unknown,41,4,878.4399999999999,1.0
+29338167,Loyal regulars,core,Unknown,65,3,719.84,1.0
+29338168,Loyal regulars,core,Unknown,35,6,228.46,1.0
+29338169,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,223,42.24,
+29338170,Fresh-market shoppers,core,Man,42,50,271.42,0.0
+29338171,Alcohol buyers,core,Unknown,13,4,176.57,5.0
+29338172,Loyal regulars,core,Unknown,37,13,270.79,1.0
+29338173,Loyal regulars,core,Family,43,16,717.55,1.0
+29338174,Snack & treat shoppers,core,Unknown,35,26,142.41,3.0
+29338175,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,228,23.73,
+29338176,Home & personal care,core,Unknown,11,16,386.8,2.0
+29338177,Occasional: new or light,occasional,Unknown,4,44,41.95,
+29338178,Occasional: new or light,occasional,Unknown,2,62,36.54,
+29338179,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,181,30.07,
+29338180,Drifting away,core,Unknown,27,59,226.08,4.0
+29338181,Loyal regulars,core,Unknown,101,6,504.52,1.0
+29338182,Home & personal care,core,Unknown,10,8,60.0,2.0
+29338183,Loyal regulars,core,Family,33,36,839.48,1.0
+29338184,Loyal regulars,core,Unknown,64,4,1076.75,1.0
+29338185,Fresh-market shoppers,core,Family,13,38,509.27,0.0
+29338186,Fresh-market shoppers,core,Unknown,8,52,74.06,0.0
+29338187,Fresh-market shoppers,core,Unknown,38,37,445.71,0.0
+29338188,Loyal regulars,core,Family,67,4,600.99,1.0
+29338189,Loyal regulars,core,Couple,109,2,1287.35,1.0
+29338190,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,4,181,68.5,
+29338191,Home & personal care,core,Unknown,14,81,366.93,2.0
+29338192,Snack & treat shoppers,core,Family,10,15,134.65,3.0
+29338193,Alcohol buyers,core,Unknown,40,6,887.19,5.0
+29338194,Loyal regulars,core,Unknown,124,2,4997.66,1.0
+29338195,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,213,66.3,
+29338196,Home & personal care,core,Unknown,16,3,179.28,2.0
+29338197,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,226,14.88,
+29338198,Loyal regulars,core,Family,68,2,551.32,1.0
+29338199,Occasional: new or light,occasional,Unknown,3,164,57.22,
+29338200,Loyal regulars,core,Unknown,35,2,590.8,1.0
+29338201,Fresh-market shoppers,core,Family,11,32,315.66,0.0
+29338202,Snack & treat shoppers,core,Unknown,15,148,112.94,3.0
+29338203,Loyal regulars,core,Family,64,6,896.13,1.0
+29338204,Fresh-market shoppers,core,Elder,22,13,251.71,0.0
+29338205,Loyal regulars,core,Unknown,73,3,655.74,1.0
+29338206,Occasional: lapsed (no visit in 6+ months),occasional,Family,1,205,29.51,
+29338207,Loyal regulars,core,Unknown,48,3,607.82,1.0
+29338208,Occasional: new or light,occasional,Family,4,23,133.38,
+29338209,Drifting away,core,Unknown,28,71,232.68,4.0
+29338210,Fresh-market shoppers,core,Family,15,34,155.15,0.0
+29338211,Fresh-market shoppers,core,Family,5,120,78.73,0.0
+29338212,Loyal regulars,core,Family,107,2,1417.27,1.0
+29338213,Home & personal care,core,Elder,36,6,806.1,2.0
+29338214,Loyal regulars,core,Unknown,27,2,190.46,1.0
+29338215,Drifting away,core,Unknown,46,80,1352.58,4.0
+29338216,Occasional: new or light,occasional,Unknown,2,148,54.23,
+29338217,"Occasional: one-time, recent",occasional,Unknown,1,148,2.2,
+29338218,Loyal regulars,core,Unknown,44,20,460.18,1.0
+29338219,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,2,198,24.45,
+29338220,Snack & treat shoppers,core,Unknown,5,44,44.93,3.0
+29338221,Fresh-market shoppers,core,Family,12,66,102.95,0.0
+29338222,Loyal regulars,core,Family,37,2,423.64,1.0
+29338223,Fresh-market shoppers,core,Elder,24,73,830.87,0.0
+29338224,Snack & treat shoppers,core,Unknown,16,59,65.50999999999999,3.0
+29338225,Fresh-market shoppers,core,Family,8,6,111.28,0.0
+29338226,Loyal regulars,core,Family,88,2,1044.29,1.0
+29338227,Loyal regulars,core,Family,21,13,356.07,1.0
+29338228,Loyal regulars,core,Family,106,3,736.95,1.0
+29338229,Loyal regulars,core,Family,121,2,1269.55,1.0
+29338230,Home & personal care,core,Woman,5,117,84.99,2.0
+29338231,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,191,5.55,
+29338232,Home & personal care,core,Unknown,23,59,349.37,2.0
+29338233,Snack & treat shoppers,core,Unknown,18,6,365.06,3.0
+29338234,Occasional: new or light,occasional,Unknown,2,90,25.37,
+29338235,Drifting away,core,Family,27,60,341.96,4.0
+29338236,Loyal regulars,core,Unknown,92,2,916.97,1.0
+29338237,Loyal regulars,core,Family,58,2,836.08,1.0
+29338238,"Occasional: one-time, recent",occasional,Unknown,1,173,17.3,
+29338239,Fresh-market shoppers,core,Family,7,47,288.85,0.0
+29338240,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,190,18.54,
+29338241,Home & personal care,core,Family,28,6,453.87,2.0
+29338242,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,187,11.98,
+29338244,Loyal regulars,core,Unknown,78,2,481.67,1.0
+29338245,Loyal regulars,core,Unknown,45,3,816.56,1.0
+29338246,Drifting away,core,Family,8,148,245.15,4.0
+29338247,Fresh-market shoppers,core,Elder,25,2,694.51,0.0
+29338248,Occasional: new or light,occasional,Unknown,2,128,32.28,
+29338249,Home & personal care,core,Unknown,20,6,654.76,2.0
+29338250,Fresh-market shoppers,core,Family,8,24,150.91,0.0
+29338251,Loyal regulars,core,Unknown,75,1,673.15,1.0
+29338252,Loyal regulars,core,Family,118,2,1639.4,1.0
+29338253,Loyal regulars,core,Family,76,1,772.74,1.0
+29338254,Home & personal care,core,Woman,11,12,139.53,2.0
+29338255,Fresh-market shoppers,core,Family,28,2,529.73,0.0
+29338256,Fresh-market shoppers,core,Unknown,34,10,115.76,0.0
+29338258,Fresh-market shoppers,core,Unknown,5,55,38.11,0.0
+29338259,"Occasional: one-time, recent",occasional,Unknown,1,156,7.65,
+29338260,"Occasional: one-time, recent",occasional,Unknown,1,157,22.75,
+29338261,Snack & treat shoppers,core,Unknown,17,6,134.24,3.0
+29338262,Snack & treat shoppers,core,Elder,6,29,110.28,3.0
+29338263,Fresh-market shoppers,core,Unknown,7,78,115.02,0.0
+29338265,Loyal regulars,core,Elder,79,2,566.85,1.0
+29338266,Home & personal care,core,Elder,24,13,256.46,2.0
+29338267,Loyal regulars,core,Family,98,2,1095.61,1.0
+29338268,Loyal regulars,core,Unknown,34,4,485.05,1.0
+29338269,Loyal regulars,core,Unknown,33,8,579.89,1.0
+29338270,Fresh-market shoppers,core,Unknown,31,8,465.16,0.0
+29338271,"Occasional: one-time, recent",occasional,Unknown,1,165,7.94,
+29338272,Fresh-market shoppers,core,Elder,9,71,77.77,0.0
+29338273,Snack & treat shoppers,core,Family,10,12,106.53,3.0
+29338274,Loyal regulars,core,Unknown,34,2,339.41,1.0
+29338275,"Occasional: one-time, recent",occasional,Unknown,1,167,9.08,
+29338276,Loyal regulars,core,Unknown,30,5,548.18,1.0
+29338277,Fresh-market shoppers,core,Family,15,23,114.87,0.0
+29338278,Home & personal care,core,Family,24,2,154.56,2.0
+29338279,Home & personal care,core,Unknown,13,29,231.25,2.0
+29338280,Fresh-market shoppers,core,Unknown,7,47,66.37,0.0
+29338281,Drifting away,core,Unknown,21,71,204.97,4.0
+29338282,Loyal regulars,core,Couple,80,8,805.03,1.0
+29338283,Occasional: new or light,occasional,Unknown,4,121,51.7,
+29338284,Occasional: new or light,occasional,Unknown,2,143,12.8,
+29338285,Occasional: new or light,occasional,Unknown,4,85,37.91,
+29338286,Occasional: new or light,occasional,Unknown,2,179,29.79,
+29338287,Snack & treat shoppers,core,Unknown,37,2,214.34,3.0
+29338288,Home & personal care,core,Woman,67,2,632.19,2.0
+29338289,Fresh-market shoppers,core,Family,18,3,723.5699999999999,0.0
+29338290,"Occasional: one-time, recent",occasional,Unknown,1,149,14.9,
+29338291,Fresh-market shoppers,core,Unknown,10,22,212.98,0.0
+29338292,Home & personal care,core,Unknown,14,51,140.24,2.0
+29338293,"Occasional: one-time, recent",occasional,Unknown,1,149,3.88,
+29338294,Occasional: new or light,occasional,Elder,4,61,58.44,
+29338295,"Occasional: one-time, recent",occasional,Unknown,1,144,4.0,
+29338296,"Occasional: one-time, recent",occasional,Unknown,1,145,30.66,
+29338297,Occasional: new or light,occasional,Unknown,2,73,19.44,
+29338298,Home & personal care,core,Unknown,5,94,26.4,2.0
+29338299,Home & personal care,core,Unknown,16,47,163.45,2.0
+29338300,"Occasional: one-time, recent",occasional,Unknown,1,87,8.77,
+29338301,Occasional: new or light,occasional,Woman,4,83,82.06,
+29338302,Home & personal care,core,Unknown,5,68,114.17,2.0
+29338303,Home & personal care,core,Family,21,2,260.27,2.0
+29338304,Occasional: new or light,occasional,Unknown,2,97,14.05,
+29338305,Fresh-market shoppers,core,Unknown,13,2,278.16,0.0
+29338306,Alcohol buyers,core,Unknown,15,12,302.53,5.0
+29338307,Loyal regulars,core,Unknown,32,9,369.76,1.0
+29338308,Fresh-market shoppers,core,Unknown,8,15,136.45,0.0
+29338309,Fresh-market shoppers,core,Unknown,5,50,22.09,0.0
+29338310,Home & personal care,core,Unknown,5,2,51.73,2.0
+29338311,Home & personal care,core,Unknown,6,37,126.9,2.0
+29338312,"Occasional: one-time, recent",occasional,Unknown,1,129,52.74,
+29338313,Occasional: new or light,occasional,Unknown,4,59,60.24,
+29338314,Fresh-market shoppers,core,Family,12,15,107.58,0.0
+29338315,Home & personal care,core,Unknown,13,3,114.81,2.0
+29338316,Home & personal care,core,Unknown,18,1,376.97,2.0
+29338318,Occasional: new or light,occasional,Unknown,4,79,38.28,
+29338319,Home & personal care,core,Unknown,5,8,72.74,2.0
+29338320,Fresh-market shoppers,core,Unknown,10,36,352.96,0.0
+29338321,Fresh-market shoppers,core,Unknown,9,20,71.58,0.0
+29338322,Occasional: new or light,occasional,Unknown,3,54,42.8,
+29338323,Loyal regulars,core,Unknown,27,2,389.72,1.0
+29338324,Occasional: new or light,occasional,Elder,3,39,48.74,
+29338325,Occasional: new or light,occasional,Woman,2,2,30.43,
+29338326,Drifting away,core,Unknown,10,51,148.76999999999998,4.0
+29338327,Fresh-market shoppers,core,Unknown,19,2,399.38,0.0
+29338328,Loyal regulars,core,Family,33,5,668.17,1.0
+29338329,Loyal regulars,core,Family,36,4,672.2,1.0
+29338330,Occasional: new or light,occasional,Unknown,3,60,28.49,
+29338332,Loyal regulars,core,Family,17,4,252.38,1.0
+29338333,Fresh-market shoppers,core,Family,14,2,207.5,0.0
+29338334,Fresh-market shoppers,core,Unknown,5,75,95.1,0.0
+29338335,Snack & treat shoppers,core,Unknown,8,6,100.86,3.0
+29338336,Home & personal care,core,Unknown,5,24,73.49,2.0
+29338337,Fresh-market shoppers,core,Unknown,5,4,103.71,0.0
+29338338,Occasional: new or light,occasional,Unknown,4,11,101.38,
+29338339,Fresh-market shoppers,core,Family,11,2,348.02,0.0
+29338340,Occasional: new or light,occasional,Unknown,2,93,38.5,
+29338341,"Occasional: one-time, recent",occasional,Unknown,1,94,6.819999999999999,
+29338342,Home & personal care,core,Unknown,10,4,62.77,2.0
+29338343,"Occasional: one-time, recent",occasional,Unknown,1,93,13.89,
+29338344,Occasional: new or light,occasional,Family,2,59,45.46,
+29338345,Occasional: new or light,occasional,Unknown,2,38,12.19,
+29338346,Home & personal care,core,Unknown,16,6,154.45000000000002,2.0
+29338347,Fresh-market shoppers,core,Unknown,12,6,106.21,0.0
+29338348,Fresh-market shoppers,core,Family,12,6,199.32,0.0
+29338350,Home & personal care,core,Unknown,21,6,370.2,2.0
+29338351,Fresh-market shoppers,core,Elder,18,4,336.79,0.0
+29338352,Fresh-market shoppers,core,Unknown,26,4,257.23,0.0
+29338353,Fresh-market shoppers,core,Unknown,6,38,73.54,0.0
+29338354,"Occasional: one-time, recent",occasional,Unknown,1,87,19.82,
+29338355,"Occasional: one-time, recent",occasional,Unknown,1,86,18.42,
+29338356,"Occasional: one-time, recent",occasional,Unknown,1,83,33.62,
+29338357,Fresh-market shoppers,core,Family,17,2,269.09,0.0
+29338358,Fresh-market shoppers,core,Unknown,14,6,278.05,0.0
+29338361,"Occasional: one-time, recent",occasional,Unknown,1,59,8.299999999999999,
+29338362,Home & personal care,core,Unknown,25,3,709.63,2.0
+29338364,Fresh-market shoppers,core,Family,15,23,76.35000000000001,0.0
+29338365,Occasional: new or light,occasional,Unknown,4,43,94.28,
+29338366,"Occasional: one-time, recent",occasional,Unknown,1,67,12.99,
+29338367,Loyal regulars,core,Family,30,2,301.29,1.0
+29338368,Occasional: new or light,occasional,Unknown,3,36,24.85,
+29338369,Occasional: new or light,occasional,Unknown,3,5,16.72,
+29338370,"Occasional: one-time, recent",occasional,Unknown,1,62,14.82,
+29338371,Occasional: new or light,occasional,Unknown,3,16,30.61,
+29338372,Home & personal care,core,Family,20,3,266.34000000000003,2.0
+29338373,Occasional: new or light,occasional,Family,4,5,123.61,
+29338374,"Occasional: one-time, recent",occasional,Unknown,1,59,24.51,
+29338375,"Occasional: one-time, recent",occasional,Unknown,1,31,6.36,
+29338962,Home & personal care,core,Unknown,5,52,58.65,2.0
+29340715,Occasional: new or light,occasional,Unknown,2,65,22.89,
+29357619,Occasional: new or light,occasional,Unknown,2,127,8.31,
+29358458,Fresh-market shoppers,core,Unknown,12,36,75.16,0.0
+29358467,Occasional: new or light,occasional,Unknown,3,109,13.16,
+29358527,Fresh-market shoppers,core,Unknown,7,134,20.84,0.0
+29358718,Occasional: new or light,occasional,Unknown,2,97,8.46,
+29358852,Fresh-market shoppers,core,Unknown,6,40,74.61,0.0
+29359147,"Occasional: one-time, recent",occasional,Unknown,1,39,3.56,
+29359163,Loyal regulars,core,Family,125,2,543.89,1.0
+29359164,Snack & treat shoppers,core,Family,217,2,1433.39,3.0
+29359165,Loyal regulars,core,Family,98,6,1002.41,1.0
+29359166,Loyal regulars,core,Family,172,2,1179.08,1.0
+29359168,Alcohol buyers,core,Unknown,33,57,300.85,5.0
+29359169,Loyal regulars,core,Family,134,2,958.63,1.0
+29359560,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,193,2.76,
+29360415,"Occasional: one-time, recent",occasional,Unknown,1,43,3.95,
+29360618,Occasional: lapsed (no visit in 6+ months),occasional,Unknown,1,211,4.07,
+29409865,Occasional: new or light,occasional,Family,3,33,74.89,
+29415975,Home & personal care,core,Unknown,8,94,98.56,2.0
+29438682,Home & personal care,core,Family,12,2,176.42,2.0
+29439146,Occasional: new or light,occasional,Family,3,80,31.12,
+29446265,Fresh-market shoppers,core,Unknown,8,2,20.46,0.0
+29446342,"Occasional: one-time, recent",occasional,Unknown,1,104,27.54,
+29446519,"Occasional: one-time, recent",occasional,Family,1,121,49.88,
+29459575,"Occasional: one-time, recent",occasional,Unknown,1,118,8.08,
+29464676,Home & personal care,core,Unknown,6,79,49.04,2.0
+29464747,Occasional: new or light,occasional,Unknown,2,36,30.9,
+29488866,"Occasional: one-time, recent",occasional,Unknown,1,155,18.99,
+29501624,"Occasional: one-time, recent",occasional,Unknown,1,22,6.05,
+29501639,Occasional: new or light,occasional,Unknown,2,68,23.31,
+29501646,"Occasional: one-time, recent",occasional,Unknown,1,97,12.62,
+29522019,Occasional: new or light,occasional,Unknown,2,16,8.11,
